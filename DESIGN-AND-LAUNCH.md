@@ -1,5 +1,11 @@
 # Roza Eats: routine coach experience
 
+## Current direction — 27 November 2026
+
+**Your work takes focus. Your food needs a plan.** The user has replaced the daily Kerala-lunch offer with protein-focused meal prep and two weekly deliveries. The current homepage, menu explorer, food log and assessment reflect this. See [current release](MEAL-PREP-RELEASE-2026-11-27.md). Earlier design notes below are historical where they refer to the six-meal studio, daily lunch or scroll-driven motion. Native calm scrolling is intentional.
+
+The delivery weekdays are illustrative, not confirmed. Final recipes, nutrition, allergens, chilling/freezing formats, cold-chain validation, component shelf life, reheating instructions and commercial costing are launch gates. Existing verified-contact, service-area, fee, capacity and launch-date inputs remain outstanding. No booking or health result is implied.
+
 ## Positioning
 
 **Your Kerala food. A routine that fits you.**

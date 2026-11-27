@@ -1,0 +1,22 @@
+day,meal_type,name,kcal_draft,protein_g_draft,status
+Monday,breakfast,"Berry–Chia Cheesecake Overnight Oats",530,39.8,Unverified V1.5 menu brief
+Monday,lunch,"Creamy Chicken Shawarma Bowl",568,88.7,Unverified V1.5 menu brief
+Monday,dinner,"Lemon–Garlic Chicken with Jowar Roti",571,47.3,Unverified V1.5 menu brief
+Tuesday,breakfast,"Mango–Coconut Overnight Oats",525,38.7,Unverified V1.5 menu brief
+Tuesday,lunch,"Chicken Burrito Little Millet Bowl",566,83.1,Unverified V1.5 menu brief
+Tuesday,dinner,"Garlic–Paprika Chicken Rice Bowl with Boiled Egg",554,49.6,Unverified V1.5 menu brief
+Wednesday,breakfast,"Ragi–Cocoa Berry Overnight Oats",538,40.9,Unverified V1.5 menu brief
+Wednesday,lunch,"Lean Beef / Chicken Quinoa Bowl",577,86.2,Unverified V1.5 menu brief
+Wednesday,dinner,"Creamy Chicken Pasta",586,46.9,Unverified V1.5 menu brief
+Thursday,breakfast,"Banana–Walnut Cinnamon Overnight Oats",555,38,Unverified V1.5 menu brief
+Thursday,lunch,"Tandoori Chicken Rice Bowl",549,85.9,Unverified V1.5 menu brief
+Thursday,dinner,"Grilled Chicken with Boiled Egg & Jowar Roti",558,47.8,Unverified V1.5 menu brief
+Friday,breakfast,"Apple–Cinnamon Raisin Overnight Oats",548,39.2,Unverified V1.5 menu brief
+Friday,lunch,"Mediterranean Chicken Little Millet Bowl",563,85.9,Unverified V1.5 menu brief
+Friday,dinner,"Garlic–Pepper Beef / Chicken Rice Bowl",566,49.3,Unverified V1.5 menu brief
+Saturday,breakfast,"Mocha–Almond Overnight Oats",558,44.1,Unverified V1.5 menu brief
+Saturday,lunch,"Creamy Chicken Shawarma Bowl",568,84.3,Unverified V1.5 menu brief
+Saturday,dinner,"Lemon–Herb Chicken with Boiled Egg & Ragi Roti",572,45.5,Unverified V1.5 menu brief
+Sunday,breakfast,"Date–Cardamom Pistachio Overnight Oats",552,39.4,Unverified V1.5 menu brief
+Sunday,lunch,"Peri–Peri Chicken Rice Bowl",582,86.2,Unverified V1.5 menu brief
+Sunday,dinner,"Beef / Chicken Kebabs with Boiled Egg & Jowar Roti",576,51,Unverified V1.5 menu brief

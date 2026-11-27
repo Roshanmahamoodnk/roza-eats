@@ -1,16 +1,22 @@
 # Roza Eats — a trainer for your food routine
 
-An English–Malayalam experience for familiar Kerala meals, thoughtful portions and a repeatable food routine. A Caroza Pvt Ltd brand; Roza Labs is the menu research and development arm.
+An English–Malayalam experience for protein-focused meal prep, two proposed weekly deliveries and a repeatable food routine. A Caroza Pvt Ltd brand; Roza Labs is the menu research and development arm.
 
 **Public website:** https://roshanmahamoodnk.github.io/roza-eats/
 
 **Latest design review:** [Whole-journey audit, award evidence and verification](DESIGN-AUDIT-2026-11-07.md). The shared `roza-ui.css` / `roza-ui.js` layer carries the established identity through discovery, questions, results, ingredients, practice, scheduling, evidence and help. Published facts and our design analysis are separated.
 
+## Current release — 27 November 2026
+
+See [meal-prep release and validation gates](MEAL-PREP-RELEASE-2026-11-27.md). This supersedes earlier daily-lunch positioning. Draft poster values are transcribed, not validated recipes. Recomputed row averages are 1,680.3 kcal and 174.0 g protein/day; headline carbohydrate, fat and fibre values are withheld because the source totals conflict.
+
 ## Experience
 
-- `index.html`: interactive daily-life prompts, swipeable/filterable six-meal discovery, a calm, manually selected routine story, live portion estimates and Roza Labs.
+- `index.html`: meal-prep positioning, labelled AI food concept, an eligibility-gated 1.6 g/kg protein illustration and clear links to the draft week and assessment.
 - `routine.html`: eight conversational steps with answer-specific acknowledgements, an evolving visual companion, expandable explanations, optional body measurements, preference-based meal ideas and a downloadable summary.
-- `menu.html`: six Kerala meal ideas, dietary filters, customizable bowls, ingredient-based reference estimates, lunch bag and proposed next-day schedule.
+- `menu.html`: V1.5 seven-day menu with 21 draft meal entries, same-meal-type swaps, transparent totals, illustrative Monday/Thursday drops, TXT export and component-specific storage guidance.
+- `food-log.html`: dated checklists for the default draft menu, opt-in current-record device storage, reset and export. Not a full dietary record; swaps and changed portions require a separate record.
+- `kerala-studio.html`: clearly labelled archive of the previous six-meal builder; calculations remain available but this is not the current service offer.
 - `my-week.html`: one habit, seven dated check-ins, an optional device-only save, bilingual download and print layout. Assessment handoff carries only a habit and meal preference.
 - `evidence.html`: primary sources, calculation assumptions, privacy, imagery disclosures and launch status.
 
@@ -24,12 +30,12 @@ This is a buildless static website. No package installation is required.
 
 ```sh
 python3 -m http.server 8000
-node --test nutrition.test.cjs routine.test.cjs week.test.cjs scroll-lab.test.cjs
+node --test nutrition.test.cjs routine.test.cjs week.test.cjs scroll-lab.test.cjs meal-prep.test.cjs
 ```
 
 Open http://localhost:8000. GitHub Pages serves `main` from `/ (root)`.
 
-The 29 automated checks cover ingredient calculations, component scaling, valid preferences, bag validation, exact 24-hour IST cutoffs, Sunday exclusions, repeat schedules, maintenance-estimate guards, dietary recommendations, walking arithmetic and contact configuration, calendar boundaries, future-day check-in restrictions, saved-state validation and private-field exclusion. Browser QA covers desktop and narrow layouts, Malayalam, normal and review-first assessment paths, portion controls, meal customization, schedule review and reset. Snapshot download and file content are verified in a standalone browser tab. Planner QA additionally covers assessment handoff, optional save/reload/removal, date-change confirmation and cancel, future-day controls, and 390/360 px English/Malayalam layouts. The Malayalam planner TXT download was inspected. A print stylesheet and native print control are included; browser-to-PDF output has not been independently verified.
+The original 29 automated checks cover ingredient calculations, component scaling, valid preferences, bag validation, exact 24-hour IST cutoffs, Sunday exclusions, repeat schedules, maintenance-estimate guards, dietary recommendations, walking arithmetic and contact configuration, calendar boundaries, future-day check-in restrictions, saved-state validation and private-field exclusion. Browser QA covers desktop and narrow layouts, Malayalam, normal and review-first assessment paths, portion controls, meal customization, schedule review and reset. Snapshot download and file content are verified in a standalone browser tab. Planner QA additionally covers assessment handoff, optional save/reload/removal, date-change confirmation and cancel, future-day controls, and 390/360 px English/Malayalam layouts. The Malayalam planner TXT download was inspected. A print stylesheet and native print control are included; browser-to-PDF output has not been independently verified.
 
 ## Contact activation
 
