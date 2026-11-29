@@ -1,3 +1,17 @@
+# Roza Eats · current meal-box website
+
+**Live:** https://roshanmahamoodnk.github.io/roza-eats/
+
+The current storefront supports seven diet directions, a **3–12 portion box per Tuesday or Saturday delivery**, quantity controls, recipe-nutrition totals and an explicitly hypothetical budget calculator. It is a launch preview: actual selling prices, delivery coverage and checkout remain unconfigured.
+
+See [the 29 November storefront release](STOREFRONT-RELEASE-2026-11-29.md) for the menu, validation, privacy and compatibility details. Thirty recipe records include 26 meal/breakfast/small-plate choices and four separate components. No clinical qualification or Roza shelf-life validation is claimed.
+
+---
+
+## Earlier project notes
+
+The historical notes below describe earlier iterations and do not override the current storefront or Tuesday/Saturday 3–12 order rules.
+
 # Roza Eats — a trainer for your food routine
 
 An English–Malayalam experience for protein-focused meal prep, two proposed weekly deliveries and a repeatable food routine. A Caroza Pvt Ltd brand; Roza Labs is the menu research and development arm.

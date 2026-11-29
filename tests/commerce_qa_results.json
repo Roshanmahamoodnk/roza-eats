@@ -1,0 +1,220 @@
+{
+  "tested_at": "2026-11-29T18:04:02.666Z",
+  "site": "/workspace/sites/roza-eats-github",
+  "scope": "Node VM tests of pure commerce functions and event/storage boundaries; not browser, clinical or production validation.",
+  "source_sha256": "02f4491fde5cf08756cd9eeb246188a19594ec3b44078eabcfa3ae02dc1cedda",
+  "data_sha256": "e1a57f3df441bf84c7f8269b313c613a62c7c9be9bc042d53254219950a999b3",
+  "recipes": 30,
+  "passed": 52,
+  "failed": 0,
+  "tests": [
+    {
+      "name": "Catalogue supplies expected independent recipe IDs",
+      "passed": true
+    },
+    {
+      "name": "Empty box has zero meals and cannot save review",
+      "passed": true
+    },
+    {
+      "name": "2 complete meals has correct review eligibility",
+      "passed": true
+    },
+    {
+      "name": "3 complete meals has correct review eligibility",
+      "passed": true
+    },
+    {
+      "name": "12 complete meals has correct review eligibility",
+      "passed": true
+    },
+    {
+      "name": "Thirteenth meal is rejected with count unchanged at twelve",
+      "passed": true
+    },
+    {
+      "name": "Adding thirteen in one call is rejected without partial mutation",
+      "passed": true
+    },
+    {
+      "name": "Repeated SKU quantities add and removing final unit deletes line",
+      "passed": true
+    },
+    {
+      "name": "Components and unknown products cannot enter meal minimum",
+      "passed": true
+    },
+    {
+      "name": "Breakfast counts as a complete meal",
+      "passed": true
+    },
+    {
+      "name": "Invalid quantity delta 0 is rejected without changing box",
+      "passed": true
+    },
+    {
+      "name": "Invalid quantity delta 0.5 is rejected without changing box",
+      "passed": true
+    },
+    {
+      "name": "Invalid quantity delta '1' is rejected without changing box",
+      "passed": true
+    },
+    {
+      "name": "Invalid quantity delta NaN is rejected without changing box",
+      "passed": true
+    },
+    {
+      "name": "Invalid quantity delta Infinity is rejected without changing box",
+      "passed": true
+    },
+    {
+      "name": "Invalid quantity delta -Infinity is rejected without changing box",
+      "passed": true
+    },
+    {
+      "name": "Restore rejects malformed line types, unknown IDs and components",
+      "passed": true
+    },
+    {
+      "name": "Restore clamps multiple valid lines to twelve complete meals",
+      "passed": true
+    },
+    {
+      "name": "Prototype-like saved keys do not pollute objects or enter box",
+      "passed": true
+    },
+    {
+      "name": "Malformed storage {not-json falls back to an empty valid box",
+      "passed": true
+    },
+    {
+      "name": "Malformed storage [] falls back to an empty valid box",
+      "passed": true
+    },
+    {
+      "name": "Malformed storage null falls back to an empty valid box",
+      "passed": true
+    },
+    {
+      "name": "Malformed storage \"bad\" falls back to an empty valid box",
+      "passed": true
+    },
+    {
+      "name": "Unknown official prices remain null and cannot become budget prices",
+      "passed": true
+    },
+    {
+      "name": "Approved true zero prices and zero fees remain real zeros",
+      "passed": true
+    },
+    {
+      "name": "Mixed prices multiply in integer paise and total exactly",
+      "passed": true
+    },
+    {
+      "name": "Known meal subtotal plus missing fee does not create payable total",
+      "passed": true
+    },
+    {
+      "name": "One unknown line prevents partial subtotal masquerading as full box total",
+      "passed": true
+    },
+    {
+      "name": "Negative fee or tax is rejected as unknown rather than charged",
+      "passed": true
+    },
+    {
+      "name": "Unsafe integer totals are not presented as valid costs",
+      "passed": true
+    },
+    {
+      "name": "Budget empty value stays unknown while zero remains zero",
+      "passed": true
+    },
+    {
+      "name": "Independent nutrition sum matches every selected portion exactly",
+      "passed": true
+    },
+    {
+      "name": "Missing nutrient propagates null without discarding known nutrients",
+      "passed": true
+    },
+    {
+      "name": "Average nutrition display preserves missing values as unknown",
+      "passed": true
+    },
+    {
+      "name": "IST date changes at 18:30 UTC rather than UTC midnight",
+      "passed": true
+    },
+    {
+      "name": "Tuesday choices roll after the IST Tuesday ends",
+      "passed": true
+    },
+    {
+      "name": "Saturday choices use India time across year boundary",
+      "passed": true
+    },
+    {
+      "name": "Invalid or stale delivery date blocks a saved review",
+      "passed": true
+    },
+    {
+      "name": "No optional analytics event or storage exists before opt-in",
+      "passed": true
+    },
+    {
+      "name": "Opt-in events allow counts/day but omit health labels, PINs and identifiers",
+      "passed": true
+    },
+    {
+      "name": "Unknown analytics names and out-of-range detail values are dropped",
+      "passed": true
+    },
+    {
+      "name": "Stored event payloads are sanitized again before display/export",
+      "passed": true
+    },
+    {
+      "name": "Stored unknown event names and medical routes are rejected",
+      "passed": true
+    },
+    {
+      "name": "Expired and future timestamps cannot extend analytics retention",
+      "passed": true
+    },
+    {
+      "name": "Analytics retention is bounded to 200 latest events",
+      "passed": true
+    },
+    {
+      "name": "Withdrawing analytics consent erases log and stops later events",
+      "passed": true
+    },
+    {
+      "name": "Preview export has true quantities and no claimed order or clinical approval",
+      "passed": true
+    },
+    {
+      "name": "Summary save action cannot export a box below the minimum",
+      "passed": true
+    },
+    {
+      "name": "Integrated catalogue has thirty records and twenty-six complete meals",
+      "passed": true
+    },
+    {
+      "name": "Every diet direction resolves to real complete meals",
+      "passed": true
+    },
+    {
+      "name": "Integrated catalogue does not assign unapproved clinical badges",
+      "passed": true
+    },
+    {
+      "name": "Commerce module has no remote analytics or order transmission API",
+      "passed": true
+    }
+  ]
+}

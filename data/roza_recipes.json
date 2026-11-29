@@ -1,0 +1,4548 @@
+[
+  {
+    "id": "RD01",
+    "name": "Lemon-herb chicken, lentil brown rice and vegetables",
+    "title": "Lemon-herb chicken bowl",
+    "description": "Bright lemon, tender chicken and earthy lentil rice. A colourful everyday bowl with broccoli and carrots.",
+    "flavour": "Mediterranean-inspired",
+    "kind": "Main",
+    "phase": "Pilot",
+    "proteinType": "Chicken",
+    "nutrition": {
+      "kcal": 534.782,
+      "protein_g": 54.61103000000001,
+      "carbs_g": 47.2759,
+      "fat_g": 14.14927,
+      "fiber_g": 11.6376,
+      "sodium_mg": 488.059,
+      "saturated_fat_g": 2.799894,
+      "sugars_g": 4.93898
+    },
+    "version": "0.2 — weighed R&D prototype, unreleased",
+    "ingredients": [
+      {
+        "name": "Chicken breast, skinless, roasted, edible cooked",
+        "g": 140,
+        "state": "Cooked edible weight",
+        "fdc": 171477
+      },
+      {
+        "name": "Lentils, boiled/drained, no salt",
+        "g": 70,
+        "state": "Cooked edible weight",
+        "fdc": 172421
+      },
+      {
+        "name": "Brown rice, long grain, cooked",
+        "g": 80,
+        "state": "Cooked edible weight",
+        "fdc": 169704
+      },
+      {
+        "name": "Broccoli, boiled/drained, no salt",
+        "g": 80,
+        "state": "Cooked edible weight",
+        "fdc": 169967
+      },
+      {
+        "name": "Carrot, boiled/drained, no salt",
+        "g": 60,
+        "state": "Cooked edible weight",
+        "fdc": 170394
+      },
+      {
+        "name": "Olive oil",
+        "g": 7.5,
+        "state": "As-used grams, not mL",
+        "fdc": 171413
+      },
+      {
+        "name": "Lemon juice",
+        "g": 10,
+        "state": "As-used grams, not mL",
+        "fdc": 167747
+      },
+      {
+        "name": "Garlic, peeled raw",
+        "g": 2,
+        "state": "Raw edible weight",
+        "fdc": 169230
+      },
+      {
+        "name": "Cumin seed, ground in kitchen",
+        "g": 0.5,
+        "state": "Dry weight",
+        "fdc": 170923
+      },
+      {
+        "name": "Oregano, dried",
+        "g": 0.5,
+        "state": "Dry weight",
+        "fdc": 171328
+      },
+      {
+        "name": "Black pepper, ground",
+        "g": 0.2,
+        "state": "Dry weight",
+        "fdc": 170931
+      },
+      {
+        "name": "Table salt",
+        "g": 0.8,
+        "state": "Dry weight",
+        "fdc": 173468
+      },
+      {
+        "name": "Potable water; USDA tap-water mineral reference",
+        "g": 15,
+        "state": "As-used grams, not mL",
+        "fdc": 173647
+      }
+    ],
+    "allergens": [],
+    "allergenNote": "Ingredient-based screen only; supplier declarations and cross-contact controls must be reviewed.",
+    "inputMass": 466.5,
+    "finishedMass": null,
+    "price": null,
+    "assessment": {
+      "sku": "RD01",
+      "name": "Lemon-herb chicken, lentil brown rice and vegetables",
+      "kind": "Main",
+      "recipe_version": "0.2 — weighed R&D prototype, unreleased",
+      "clinical_product_approval": false,
+      "approved_medical_badges": [],
+      "low_fodmap": {
+        "status": "unvalidated",
+        "ingredients_requiring_portion_and_combination_review": [
+          "garlic",
+          "lentils",
+          "broccoli"
+        ],
+        "note": "Flagging an ingredient is a review trigger, not a complete FODMAP assay or automatic failure."
+      },
+      "mediterranean": {
+        "culinary_style_candidate": true,
+        "clinical_suitability": "unvalidated"
+      },
+      "diabetes_friendly": {
+        "status": "unvalidated",
+        "total_carbohydrate_g": 47.28,
+        "planning_information_only": true
+      },
+      "gluten_free": {
+        "status": "ingredient-screen candidate; supply and cross-contact unverified",
+        "finished_product_test": null,
+        "cross_contact_plan_verified": false
+      },
+      "heart_friendly_dash": {
+        "status": "unvalidated",
+        "internal_numeric_screen_pass": true,
+        "sodium_mg": 488.1,
+        "saturated_fat_g": 2.8,
+        "whole_day_pattern_review": false
+      },
+      "carb_conscious": {
+        "status": "estimated nutrition filter only",
+        "complete_meal_filter_eligible": false,
+        "total_carbohydrate_g": 47.28,
+        "criterion_g": 40,
+        "regulatory_low_carb_claim": false
+      },
+      "glp1_support": {
+        "status": "unvalidated",
+        "needs_individual_portion_and_tolerance_review": true,
+        "smaller_portion_formula_available": false
+      },
+      "allergen_note": "Ingredient-list allergens do not establish freedom from cross-contact."
+    },
+    "process": [
+      "Prepare unsalted cooked components to the reference state and weigh after draining/cooling under the validated process.",
+      "Blend measured oil, lemon, garlic, cumin, oregano, pepper, salt and water; heat the sauce under the validated process and allocate the entire measured sauce to the portion.",
+      "Fold lentils through rice; pack chicken with sauce in one compartment and vegetables/rice in the other."
+    ],
+    "quality": [
+      "Chicken juiciness after reheat",
+      "Lentil integrity",
+      "Rice dryness and measured sauce uptake"
+    ],
+    "storageStatus": "Candidate for frozen, fully cooked, single-portion reheat service. No finished-product shelf life or microwave time has been validated.",
+    "mediterranean": true,
+    "carb40": false
+  },
+  {
+    "id": "RD02",
+    "name": "Smoky paprika chicken and black-bean rice bowl",
+    "title": "Smoky paprika chicken",
+    "description": "Tomato and paprika bring warmth to chicken, black beans and brown rice. Built for a satisfying lunch.",
+    "flavour": "Smoky & savoury",
+    "kind": "Main",
+    "phase": "Pilot",
+    "proteinType": "Chicken",
+    "nutrition": {
+      "kcal": 534.138,
+      "protein_g": 54.795390000000005,
+      "carbs_g": 51.083200000000005,
+      "fat_g": 12.31378,
+      "fiber_g": 10.9177,
+      "sodium_mg": 396.02,
+      "saturated_fat_g": 2.5610500000000003,
+      "sugars_g": 7.50044
+    },
+    "version": "0.2 — weighed R&D prototype, unreleased",
+    "ingredients": [
+      {
+        "name": "Chicken breast, skinless, roasted, edible cooked",
+        "g": 140,
+        "state": "Cooked edible weight",
+        "fdc": 171477
+      },
+      {
+        "name": "Black beans, boiled/drained, no salt",
+        "g": 80,
+        "state": "Cooked edible weight",
+        "fdc": 173735
+      },
+      {
+        "name": "Brown rice, long grain, cooked",
+        "g": 70,
+        "state": "Cooked edible weight",
+        "fdc": 169704
+      },
+      {
+        "name": "Red sweet pepper, cooked/drained, no salt",
+        "g": 80,
+        "state": "Cooked edible weight",
+        "fdc": 170110
+      },
+      {
+        "name": "Onion, cooked/boiled/drained, no salt",
+        "g": 30,
+        "state": "Cooked edible weight",
+        "fdc": 170001
+      },
+      {
+        "name": "Tomato puree, canned, no added salt",
+        "g": 40,
+        "state": "As-used weight",
+        "fdc": 170460
+      },
+      {
+        "name": "Olive oil",
+        "g": 5.5,
+        "state": "As-used grams, not mL",
+        "fdc": 171413
+      },
+      {
+        "name": "Paprika; smoked form is a culinary prototype specification",
+        "g": 1.5,
+        "state": "Dry weight",
+        "fdc": 171329
+      },
+      {
+        "name": "Cumin seed, ground in kitchen",
+        "g": 0.8,
+        "state": "Dry weight",
+        "fdc": 170923
+      },
+      {
+        "name": "Garlic, peeled raw",
+        "g": 3,
+        "state": "Raw edible weight",
+        "fdc": 169230
+      },
+      {
+        "name": "Cayenne pepper powder",
+        "g": 0.1,
+        "state": "Dry weight",
+        "fdc": 170932
+      },
+      {
+        "name": "Table salt",
+        "g": 0.7,
+        "state": "Dry weight",
+        "fdc": 173468
+      },
+      {
+        "name": "Potable water; USDA tap-water mineral reference",
+        "g": 20,
+        "state": "As-used grams, not mL",
+        "fdc": 173647
+      }
+    ],
+    "allergens": [],
+    "allergenNote": "Ingredient-based screen only; supplier declarations and cross-contact controls must be reviewed.",
+    "inputMass": 471.6,
+    "finishedMass": null,
+    "price": null,
+    "assessment": {
+      "sku": "RD02",
+      "name": "Smoky paprika chicken and black-bean rice bowl",
+      "kind": "Main",
+      "recipe_version": "0.2 — weighed R&D prototype, unreleased",
+      "clinical_product_approval": false,
+      "approved_medical_badges": [],
+      "low_fodmap": {
+        "status": "unvalidated",
+        "ingredients_requiring_portion_and_combination_review": [
+          "garlic",
+          "onion",
+          "black_beans"
+        ],
+        "note": "Flagging an ingredient is a review trigger, not a complete FODMAP assay or automatic failure."
+      },
+      "mediterranean": {
+        "culinary_style_candidate": false,
+        "clinical_suitability": "unvalidated"
+      },
+      "diabetes_friendly": {
+        "status": "unvalidated",
+        "total_carbohydrate_g": 51.08,
+        "planning_information_only": true
+      },
+      "gluten_free": {
+        "status": "ingredient-screen candidate; supply and cross-contact unverified",
+        "finished_product_test": null,
+        "cross_contact_plan_verified": false
+      },
+      "heart_friendly_dash": {
+        "status": "unvalidated",
+        "internal_numeric_screen_pass": true,
+        "sodium_mg": 396.0,
+        "saturated_fat_g": 2.56,
+        "whole_day_pattern_review": false
+      },
+      "carb_conscious": {
+        "status": "estimated nutrition filter only",
+        "complete_meal_filter_eligible": false,
+        "total_carbohydrate_g": 51.08,
+        "criterion_g": 40,
+        "regulatory_low_carb_claim": false
+      },
+      "glp1_support": {
+        "status": "unvalidated",
+        "needs_individual_portion_and_tolerance_review": true,
+        "smaller_portion_formula_available": false
+      },
+      "allergen_note": "Ingredient-list allergens do not establish freedom from cross-contact."
+    },
+    "process": [
+      "Prepare and weigh the cooked unsalted chicken, beans, rice and vegetables.",
+      "Make a measured tomato-paprika sauce with the specified aromatics, oil, salt and water; retain the full sauce rather than draining it.",
+      "Pack sauce with chicken and keep rice/beans in a separate compartment if texture trials support it."
+    ],
+    "quality": [
+      "Smoky flavour acceptance",
+      "Bean splitting",
+      "Sauce pooling after thaw/reheat"
+    ],
+    "storageStatus": "Candidate for frozen, fully cooked, single-portion reheat service. No finished-product shelf life or microwave time has been validated.",
+    "mediterranean": false,
+    "carb40": false
+  },
+  {
+    "id": "RD03",
+    "name": "Chicken shawarma, quinoa and chickpea bowl",
+    "title": "Chicken shawarma & quinoa",
+    "description": "Warm shawarma spices, chicken and chickpeas with quinoa and a yogurt-based sauce.",
+    "flavour": "Mediterranean-inspired",
+    "kind": "Main",
+    "phase": "Pilot",
+    "proteinType": "Chicken",
+    "nutrition": {
+      "kcal": 534.358,
+      "protein_g": 57.91480000000001,
+      "carbs_g": 46.117360000000005,
+      "fat_g": 13.19625,
+      "fiber_g": 11.3711,
+      "sodium_mg": 446.22099999999995,
+      "saturated_fat_g": 2.4769780000000003,
+      "sugars_g": null
+    },
+    "version": "0.1 — weighed R&D prototype, unreleased",
+    "ingredients": [
+      {
+        "name": "Chicken breast, skinless, roasted, edible cooked",
+        "g": 140,
+        "state": "Cooked edible weight",
+        "fdc": 171477
+      },
+      {
+        "name": "Quinoa, cooked",
+        "g": 80,
+        "state": "Cooked edible weight",
+        "fdc": 168917
+      },
+      {
+        "name": "Chickpeas, boiled/drained, no salt",
+        "g": 60,
+        "state": "Cooked edible weight",
+        "fdc": 173757
+      },
+      {
+        "name": "Cauliflower, cooked/drained, no salt",
+        "g": 80,
+        "state": "Cooked edible weight",
+        "fdc": 170397
+      },
+      {
+        "name": "Carrot, boiled/drained, no salt",
+        "g": 60,
+        "state": "Cooked edible weight",
+        "fdc": 170394
+      },
+      {
+        "name": "Greek yogurt, plain, nonfat",
+        "g": 30,
+        "state": "As-used weight",
+        "fdc": 170894
+      },
+      {
+        "name": "Olive oil",
+        "g": 4,
+        "state": "As-used grams, not mL",
+        "fdc": 171413
+      },
+      {
+        "name": "Lemon juice",
+        "g": 10,
+        "state": "As-used grams, not mL",
+        "fdc": 167747
+      },
+      {
+        "name": "Garlic, peeled raw",
+        "g": 3,
+        "state": "Raw edible weight",
+        "fdc": 169230
+      },
+      {
+        "name": "Cumin seed, ground in kitchen",
+        "g": 1,
+        "state": "Dry weight",
+        "fdc": 170923
+      },
+      {
+        "name": "Paprika; smoked form is a culinary prototype specification",
+        "g": 0.8,
+        "state": "Dry weight",
+        "fdc": 171329
+      },
+      {
+        "name": "Coriander seed, ground in kitchen",
+        "g": 0.8,
+        "state": "Dry weight",
+        "fdc": 170922
+      },
+      {
+        "name": "Turmeric powder",
+        "g": 0.3,
+        "state": "Dry weight",
+        "fdc": 172231
+      },
+      {
+        "name": "Black pepper, ground",
+        "g": 0.2,
+        "state": "Dry weight",
+        "fdc": 170931
+      },
+      {
+        "name": "Table salt",
+        "g": 0.7,
+        "state": "Dry weight",
+        "fdc": 173468
+      },
+      {
+        "name": "Potable water; USDA tap-water mineral reference",
+        "g": 15,
+        "state": "As-used grams, not mL",
+        "fdc": 173647
+      }
+    ],
+    "allergens": [
+      "Milk"
+    ],
+    "allergenNote": "Ingredient-based screen only; supplier declarations and cross-contact controls must be reviewed.",
+    "inputMass": 485.8,
+    "finishedMass": null,
+    "price": null,
+    "assessment": {
+      "sku": "RD03",
+      "name": "Chicken shawarma, quinoa and chickpea bowl",
+      "kind": "Main",
+      "recipe_version": "0.1 — weighed R&D prototype, unreleased",
+      "clinical_product_approval": false,
+      "approved_medical_badges": [],
+      "low_fodmap": {
+        "status": "unvalidated",
+        "ingredients_requiring_portion_and_combination_review": [
+          "garlic",
+          "chickpeas",
+          "cauliflower",
+          "greek_yogurt"
+        ],
+        "note": "Flagging an ingredient is a review trigger, not a complete FODMAP assay or automatic failure."
+      },
+      "mediterranean": {
+        "culinary_style_candidate": true,
+        "clinical_suitability": "unvalidated"
+      },
+      "diabetes_friendly": {
+        "status": "unvalidated",
+        "total_carbohydrate_g": 46.12,
+        "planning_information_only": true
+      },
+      "gluten_free": {
+        "status": "ingredient-screen candidate; supply and cross-contact unverified",
+        "finished_product_test": null,
+        "cross_contact_plan_verified": false
+      },
+      "heart_friendly_dash": {
+        "status": "unvalidated",
+        "internal_numeric_screen_pass": true,
+        "sodium_mg": 446.2,
+        "saturated_fat_g": 2.48,
+        "whole_day_pattern_review": false
+      },
+      "carb_conscious": {
+        "status": "estimated nutrition filter only",
+        "complete_meal_filter_eligible": false,
+        "total_carbohydrate_g": 46.12,
+        "criterion_g": 40,
+        "regulatory_low_carb_claim": false
+      },
+      "glp1_support": {
+        "status": "unvalidated",
+        "needs_individual_portion_and_tolerance_review": true,
+        "smaller_portion_formula_available": false
+      },
+      "allergen_note": "Ingredient-list allergens do not establish freedom from cross-contact."
+    },
+    "process": [
+      "Use the listed cooked weights for chicken, quinoa, chickpeas and vegetables.",
+      "Disperse spices, garlic, oil, salt and water into yogurt; finish as a cooked sauce under the validated process and retain all sauce.",
+      "Pack with cooked vegetables; omit raw cucumber/leaf salad from the frozen tray."
+    ],
+    "quality": [
+      "Yogurt-sauce splitting",
+      "Chicken dryness",
+      "Quinoa/chickpea texture"
+    ],
+    "storageStatus": "Candidate for frozen, fully cooked, single-portion reheat service. No finished-product shelf life or microwave time has been validated.",
+    "mediterranean": true,
+    "carb40": false
+  },
+  {
+    "id": "RD04",
+    "name": "Tomato-basil chicken and whole-wheat pasta",
+    "title": "Tomato-basil chicken pasta",
+    "description": "Whole-wheat pasta with chicken, lentils and spinach in a generous tomato and basil sauce.",
+    "flavour": "Comforting classics",
+    "kind": "Main",
+    "phase": "Pilot",
+    "proteinType": "Chicken",
+    "nutrition": {
+      "kcal": 520.289,
+      "protein_g": 56.704640000000005,
+      "carbs_g": 50.77606,
+      "fat_g": 11.2709,
+      "fiber_g": 10.6721,
+      "sodium_mg": 482.487,
+      "saturated_fat_g": 2.308949,
+      "sugars_g": 6.34745
+    },
+    "version": "0.1 — weighed R&D prototype, unreleased",
+    "ingredients": [
+      {
+        "name": "Chicken breast, skinless, roasted, edible cooked",
+        "g": 140,
+        "state": "Cooked edible weight",
+        "fdc": 171477
+      },
+      {
+        "name": "Whole-wheat pasta, cooked",
+        "g": 100,
+        "state": "Cooked edible weight",
+        "fdc": 168910
+      },
+      {
+        "name": "Lentils, boiled/drained, no salt",
+        "g": 40,
+        "state": "Cooked edible weight",
+        "fdc": 172421
+      },
+      {
+        "name": "Spinach, boiled/drained, no salt",
+        "g": 60,
+        "state": "Cooked edible weight",
+        "fdc": 168463
+      },
+      {
+        "name": "Tomato puree, canned, no added salt",
+        "g": 70,
+        "state": "As-used weight",
+        "fdc": 170460
+      },
+      {
+        "name": "Onion, cooked/boiled/drained, no salt",
+        "g": 25,
+        "state": "Cooked edible weight",
+        "fdc": 170001
+      },
+      {
+        "name": "Olive oil",
+        "g": 4,
+        "state": "As-used grams, not mL",
+        "fdc": 171413
+      },
+      {
+        "name": "Garlic, peeled raw",
+        "g": 3,
+        "state": "Raw edible weight",
+        "fdc": 169230
+      },
+      {
+        "name": "Basil, dried",
+        "g": 0.8,
+        "state": "Dry weight",
+        "fdc": 171317
+      },
+      {
+        "name": "Oregano, dried",
+        "g": 0.3,
+        "state": "Dry weight",
+        "fdc": 171328
+      },
+      {
+        "name": "Table salt",
+        "g": 0.8,
+        "state": "Dry weight",
+        "fdc": 173468
+      },
+      {
+        "name": "Potable water; USDA tap-water mineral reference",
+        "g": 10,
+        "state": "As-used grams, not mL",
+        "fdc": 173647
+      }
+    ],
+    "allergens": [
+      "Wheat/gluten"
+    ],
+    "allergenNote": "Ingredient-based screen only; supplier declarations and cross-contact controls must be reviewed.",
+    "inputMass": 453.9,
+    "finishedMass": null,
+    "price": null,
+    "assessment": {
+      "sku": "RD04",
+      "name": "Tomato-basil chicken and whole-wheat pasta",
+      "kind": "Main",
+      "recipe_version": "0.1 — weighed R&D prototype, unreleased",
+      "clinical_product_approval": false,
+      "approved_medical_badges": [],
+      "low_fodmap": {
+        "status": "unvalidated",
+        "ingredients_requiring_portion_and_combination_review": [
+          "garlic",
+          "onion",
+          "lentils",
+          "pasta"
+        ],
+        "note": "Flagging an ingredient is a review trigger, not a complete FODMAP assay or automatic failure."
+      },
+      "mediterranean": {
+        "culinary_style_candidate": true,
+        "clinical_suitability": "unvalidated"
+      },
+      "diabetes_friendly": {
+        "status": "unvalidated",
+        "total_carbohydrate_g": 50.78,
+        "planning_information_only": true
+      },
+      "gluten_free": {
+        "status": "contains deliberate wheat ingredient; reformulation needed",
+        "finished_product_test": null,
+        "cross_contact_plan_verified": false
+      },
+      "heart_friendly_dash": {
+        "status": "unvalidated",
+        "internal_numeric_screen_pass": true,
+        "sodium_mg": 482.5,
+        "saturated_fat_g": 2.31,
+        "whole_day_pattern_review": false
+      },
+      "carb_conscious": {
+        "status": "estimated nutrition filter only",
+        "complete_meal_filter_eligible": false,
+        "total_carbohydrate_g": 50.78,
+        "criterion_g": 40,
+        "regulatory_low_carb_claim": false
+      },
+      "glp1_support": {
+        "status": "unvalidated",
+        "needs_individual_portion_and_tolerance_review": true,
+        "smaller_portion_formula_available": false
+      },
+      "allergen_note": "Ingredient-list allergens do not establish freedom from cross-contact."
+    },
+    "process": [
+      "Cook and drain pasta to the controlled test endpoint; weigh the cooked amount, rather than using a dry-pasta nutrient entry.",
+      "Build the measured tomato, onion, garlic and herb sauce; include all oil.",
+      "Fold lentils and spinach into sauce, coat chicken and pasta, then pack to minimize exposed dry pasta."
+    ],
+    "quality": [
+      "Pasta firmness after reheat",
+      "Sauce absorption",
+      "Surface drying"
+    ],
+    "storageStatus": "Candidate for frozen, fully cooked, single-portion reheat service. No finished-product shelf life or microwave time has been validated.",
+    "mediterranean": true,
+    "carb40": false
+  },
+  {
+    "id": "RD05",
+    "name": "Lean chicken meatballs with white beans and tomato rice",
+    "title": "Chicken meatballs & white beans",
+    "description": "Lean chicken meatballs, white beans and tomato rice. Familiar comfort with a carefully weighed recipe.",
+    "flavour": "Comforting classics",
+    "kind": "Main",
+    "phase": "Pilot",
+    "proteinType": "Chicken",
+    "nutrition": {
+      "kcal": 534.785,
+      "protein_g": 59.2992,
+      "carbs_g": 49.714299999999994,
+      "fat_g": 11.1078,
+      "fiber_g": 9.9845,
+      "sodium_mg": 454.731,
+      "saturated_fat_g": 2.244415,
+      "sugars_g": 5.7368500000000004
+    },
+    "version": "0.1 — weighed R&D prototype, unreleased",
+    "ingredients": [
+      {
+        "name": "Chicken breast, skinless/boneless, no added solution",
+        "g": 200,
+        "state": "Raw edible weight",
+        "fdc": 171077
+      },
+      {
+        "name": "Whole egg, raw, without shell",
+        "g": 10,
+        "state": "Raw edible weight",
+        "fdc": 171287
+      },
+      {
+        "name": "Oats, regular/quick, dry, not fortified",
+        "g": 10,
+        "state": "Dry weight",
+        "fdc": 173904
+      },
+      {
+        "name": "White beans, boiled/drained, no salt",
+        "g": 65,
+        "state": "Cooked edible weight",
+        "fdc": 175203
+      },
+      {
+        "name": "Brown rice, long grain, cooked",
+        "g": 50,
+        "state": "Cooked edible weight",
+        "fdc": 169704
+      },
+      {
+        "name": "Tomato puree, canned, no added salt",
+        "g": 75,
+        "state": "As-used weight",
+        "fdc": 170460
+      },
+      {
+        "name": "Onion, cooked/boiled/drained, no salt",
+        "g": 25,
+        "state": "Cooked edible weight",
+        "fdc": 170001
+      },
+      {
+        "name": "Spinach, boiled/drained, no salt",
+        "g": 70,
+        "state": "Cooked edible weight",
+        "fdc": 168463
+      },
+      {
+        "name": "Olive oil",
+        "g": 3,
+        "state": "As-used grams, not mL",
+        "fdc": 171413
+      },
+      {
+        "name": "Garlic, peeled raw",
+        "g": 3,
+        "state": "Raw edible weight",
+        "fdc": 169230
+      },
+      {
+        "name": "Oregano, dried",
+        "g": 0.5,
+        "state": "Dry weight",
+        "fdc": 171328
+      },
+      {
+        "name": "Paprika; smoked form is a culinary prototype specification",
+        "g": 1,
+        "state": "Dry weight",
+        "fdc": 171329
+      },
+      {
+        "name": "Table salt",
+        "g": 0.7,
+        "state": "Dry weight",
+        "fdc": 173468
+      },
+      {
+        "name": "Potable water; USDA tap-water mineral reference",
+        "g": 15,
+        "state": "As-used grams, not mL",
+        "fdc": 173647
+      }
+    ],
+    "allergens": [
+      "Egg",
+      "Oats; check wheat/gluten cross-contact"
+    ],
+    "allergenNote": "Ingredient-based screen only; supplier declarations and cross-contact controls must be reviewed.",
+    "inputMass": 528.2,
+    "finishedMass": null,
+    "price": null,
+    "assessment": {
+      "sku": "RD05",
+      "name": "Lean chicken meatballs with white beans and tomato rice",
+      "kind": "Main",
+      "recipe_version": "0.1 — weighed R&D prototype, unreleased",
+      "clinical_product_approval": false,
+      "approved_medical_badges": [],
+      "low_fodmap": {
+        "status": "unvalidated",
+        "ingredients_requiring_portion_and_combination_review": [
+          "garlic",
+          "onion",
+          "white_beans",
+          "oats"
+        ],
+        "note": "Flagging an ingredient is a review trigger, not a complete FODMAP assay or automatic failure."
+      },
+      "mediterranean": {
+        "culinary_style_candidate": true,
+        "clinical_suitability": "unvalidated"
+      },
+      "diabetes_friendly": {
+        "status": "unvalidated",
+        "total_carbohydrate_g": 49.71,
+        "planning_information_only": true
+      },
+      "gluten_free": {
+        "status": "oat supply needs gluten verification plus cross-contact controls",
+        "finished_product_test": null,
+        "cross_contact_plan_verified": false
+      },
+      "heart_friendly_dash": {
+        "status": "unvalidated",
+        "internal_numeric_screen_pass": true,
+        "sodium_mg": 454.7,
+        "saturated_fat_g": 2.24,
+        "whole_day_pattern_review": false
+      },
+      "carb_conscious": {
+        "status": "estimated nutrition filter only",
+        "complete_meal_filter_eligible": false,
+        "total_carbohydrate_g": 49.71,
+        "criterion_g": 40,
+        "regulatory_low_carb_claim": false
+      },
+      "glp1_support": {
+        "status": "unvalidated",
+        "needs_individual_portion_and_tolerance_review": true,
+        "smaller_portion_formula_available": false
+      },
+      "allergen_note": "Ingredient-list allergens do not establish freedom from cross-contact."
+    },
+    "process": [
+      "Mince the specified lean raw breast; mix with measured egg, oats, part of the salt and seasoning. Record meatball count and raw piece mass.",
+      "Cook meatballs with the measured tomato sauce using the validated poultry process. Retain the cooking liquid in the sauce; record any discarded fat/liquid.",
+      "Add weighed cooked beans, rice and spinach. Measure the final batch yield and portion by cooked mass."
+    ],
+    "quality": [
+      "Meatball binding and fracture",
+      "Dryness after second heating",
+      "Cooking yield and sauce loss"
+    ],
+    "storageStatus": "Candidate for frozen, fully cooked, single-portion reheat service. No finished-product shelf life or microwave time has been validated.",
+    "mediterranean": true,
+    "carb40": false
+  },
+  {
+    "id": "RD06",
+    "name": "Spiced tofu-edamame keema over cauliflower",
+    "title": "Tofu & edamame keema",
+    "description": "Crumbled firm tofu and edamame in a warm spiced tomato sauce, served over cauliflower.",
+    "flavour": "Plant-forward",
+    "kind": "Main",
+    "phase": "Pilot",
+    "proteinType": "Plant-based recipe",
+    "nutrition": {
+      "kcal": 520.2959999999999,
+      "protein_g": 51.627539999999996,
+      "carbs_g": 27.40973,
+      "fat_g": 28.50955,
+      "fiber_g": 12.2473,
+      "sodium_mg": 382.58200000000005,
+      "saturated_fat_g": 3.9620819999999997,
+      "sugars_g": null
+    },
+    "version": "0.1 — weighed R&D prototype, unreleased",
+    "ingredients": [
+      {
+        "name": "Firm calcium-set tofu, drained; USDA raw reference",
+        "g": 230,
+        "state": "Drained tofu before final cooking",
+        "fdc": 172475
+      },
+      {
+        "name": "Green soybeans, boiled/drained, no salt",
+        "g": 70,
+        "state": "Cooked edible shelled weight",
+        "fdc": 169283
+      },
+      {
+        "name": "Cauliflower, cooked/drained, no salt",
+        "g": 80,
+        "state": "Cooked edible weight",
+        "fdc": 170397
+      },
+      {
+        "name": "Tomato puree, canned, no added salt",
+        "g": 50,
+        "state": "As-used weight",
+        "fdc": 170460
+      },
+      {
+        "name": "Onion, cooked/boiled/drained, no salt",
+        "g": 25,
+        "state": "Cooked edible weight",
+        "fdc": 170001
+      },
+      {
+        "name": "Olive oil",
+        "g": 3,
+        "state": "As-used grams, not mL",
+        "fdc": 171413
+      },
+      {
+        "name": "Garlic, peeled raw",
+        "g": 3,
+        "state": "Raw edible weight",
+        "fdc": 169230
+      },
+      {
+        "name": "Ginger root, trimmed raw",
+        "g": 3,
+        "state": "Raw edible weight",
+        "fdc": 169231
+      },
+      {
+        "name": "Cumin seed, ground in kitchen",
+        "g": 0.8,
+        "state": "Dry weight",
+        "fdc": 170923
+      },
+      {
+        "name": "Coriander seed, ground in kitchen",
+        "g": 0.8,
+        "state": "Dry weight",
+        "fdc": 170922
+      },
+      {
+        "name": "Turmeric powder",
+        "g": 0.4,
+        "state": "Dry weight",
+        "fdc": 172231
+      },
+      {
+        "name": "Paprika; smoked form is a culinary prototype specification",
+        "g": 0.7,
+        "state": "Dry weight",
+        "fdc": 171329
+      },
+      {
+        "name": "Table salt",
+        "g": 0.8,
+        "state": "Dry weight",
+        "fdc": 173468
+      },
+      {
+        "name": "Potable water; USDA tap-water mineral reference",
+        "g": 15,
+        "state": "As-used grams, not mL",
+        "fdc": 173647
+      }
+    ],
+    "allergens": [
+      "Soy"
+    ],
+    "allergenNote": "Ingredient-based screen only; supplier declarations and cross-contact controls must be reviewed.",
+    "inputMass": 482.5,
+    "finishedMass": null,
+    "price": null,
+    "assessment": {
+      "sku": "RD06",
+      "name": "Spiced tofu-edamame keema over cauliflower",
+      "kind": "Main",
+      "recipe_version": "0.1 — weighed R&D prototype, unreleased",
+      "clinical_product_approval": false,
+      "approved_medical_badges": [],
+      "low_fodmap": {
+        "status": "unvalidated",
+        "ingredients_requiring_portion_and_combination_review": [
+          "garlic",
+          "onion",
+          "cauliflower",
+          "edamame"
+        ],
+        "note": "Flagging an ingredient is a review trigger, not a complete FODMAP assay or automatic failure."
+      },
+      "mediterranean": {
+        "culinary_style_candidate": false,
+        "clinical_suitability": "unvalidated"
+      },
+      "diabetes_friendly": {
+        "status": "unvalidated",
+        "total_carbohydrate_g": 27.41,
+        "planning_information_only": true
+      },
+      "gluten_free": {
+        "status": "ingredient-screen candidate; supply and cross-contact unverified",
+        "finished_product_test": null,
+        "cross_contact_plan_verified": false
+      },
+      "heart_friendly_dash": {
+        "status": "unvalidated",
+        "internal_numeric_screen_pass": true,
+        "sodium_mg": 382.6,
+        "saturated_fat_g": 3.96,
+        "whole_day_pattern_review": false
+      },
+      "carb_conscious": {
+        "status": "estimated nutrition filter only",
+        "complete_meal_filter_eligible": true,
+        "total_carbohydrate_g": 27.41,
+        "criterion_g": 40,
+        "regulatory_low_carb_claim": false
+      },
+      "glp1_support": {
+        "status": "unvalidated",
+        "needs_individual_portion_and_tolerance_review": true,
+        "smaller_portion_formula_available": false
+      },
+      "allergen_note": "Ingredient-list allergens do not establish freedom from cross-contact."
+    },
+    "process": [
+      "Drain tofu consistently and weigh before final cooking; crumble without squeezing away unmeasured solids.",
+      "Cook the measured spice/tomato sauce and combine with tofu and weighed cooked shelled soybeans.",
+      "Pack with cauliflower; record liquid release and final yield."
+    ],
+    "quality": [
+      "Tofu chew and water purge",
+      "Keema particle size",
+      "Soy flavour acceptance"
+    ],
+    "storageStatus": "Candidate for frozen, fully cooked, single-portion reheat service. No finished-product shelf life or microwave time has been validated.",
+    "mediterranean": false,
+    "carb40": true
+  },
+  {
+    "id": "RD07",
+    "name": "Sesame-ginger chicken with brown rice and edamame",
+    "title": "Sesame-ginger chicken",
+    "description": "Ginger, sesame and a measured soy-honey glaze, with brown rice, edamame and vegetables.",
+    "flavour": "Ginger & sesame",
+    "kind": "Main",
+    "phase": "Phase 2",
+    "proteinType": "Chicken",
+    "nutrition": {
+      "kcal": 526.76,
+      "protein_g": 56.400000000000006,
+      "carbs_g": 39.486599999999996,
+      "fat_g": 16.3695,
+      "fiber_g": 8.569,
+      "sodium_mg": 473.436,
+      "saturated_fat_g": 3.00833,
+      "sugars_g": null
+    },
+    "version": "0.2 — weighed R&D prototype, unreleased",
+    "ingredients": [
+      {
+        "name": "Chicken breast, skinless, roasted, edible cooked",
+        "g": 140,
+        "state": "Cooked edible weight",
+        "fdc": 171477
+      },
+      {
+        "name": "Brown rice, long grain, cooked",
+        "g": 65,
+        "state": "Cooked edible weight",
+        "fdc": 169704
+      },
+      {
+        "name": "Green soybeans, boiled/drained, no salt",
+        "g": 60,
+        "state": "Cooked edible shelled weight",
+        "fdc": 169283
+      },
+      {
+        "name": "Broccoli, boiled/drained, no salt",
+        "g": 80,
+        "state": "Cooked edible weight",
+        "fdc": 169967
+      },
+      {
+        "name": "Carrot, boiled/drained, no salt",
+        "g": 50,
+        "state": "Cooked edible weight",
+        "fdc": 170394
+      },
+      {
+        "name": "Sesame kernels, toasted, no salt",
+        "g": 4,
+        "state": "Dry weight",
+        "fdc": 170152
+      },
+      {
+        "name": "Olive oil",
+        "g": 4.5,
+        "state": "As-used grams, not mL",
+        "fdc": 171413
+      },
+      {
+        "name": "Reduced-sodium soy sauce; generic USDA reference",
+        "g": 6,
+        "state": "As-used weight",
+        "fdc": 172473
+      },
+      {
+        "name": "Garlic, peeled raw",
+        "g": 3,
+        "state": "Raw edible weight",
+        "fdc": 169230
+      },
+      {
+        "name": "Ginger root, trimmed raw",
+        "g": 4,
+        "state": "Raw edible weight",
+        "fdc": 169231
+      },
+      {
+        "name": "Honey",
+        "g": 4,
+        "state": "As-used weight",
+        "fdc": 169640
+      },
+      {
+        "name": "Table salt",
+        "g": 0.2,
+        "state": "Dry weight",
+        "fdc": 173468
+      },
+      {
+        "name": "Potable water; USDA tap-water mineral reference",
+        "g": 20,
+        "state": "As-used grams, not mL",
+        "fdc": 173647
+      }
+    ],
+    "allergens": [
+      "Sesame",
+      "Soy",
+      "Wheat"
+    ],
+    "allergenNote": "Ingredient-based screen only; supplier declarations and cross-contact controls must be reviewed.",
+    "inputMass": 440.7,
+    "finishedMass": null,
+    "price": null,
+    "assessment": {
+      "sku": "RD07",
+      "name": "Sesame-ginger chicken with brown rice and edamame",
+      "kind": "Main",
+      "recipe_version": "0.2 — weighed R&D prototype, unreleased",
+      "clinical_product_approval": false,
+      "approved_medical_badges": [],
+      "low_fodmap": {
+        "status": "unvalidated",
+        "ingredients_requiring_portion_and_combination_review": [
+          "garlic",
+          "honey",
+          "edamame",
+          "broccoli"
+        ],
+        "note": "Flagging an ingredient is a review trigger, not a complete FODMAP assay or automatic failure."
+      },
+      "mediterranean": {
+        "culinary_style_candidate": false,
+        "clinical_suitability": "unvalidated"
+      },
+      "diabetes_friendly": {
+        "status": "unvalidated",
+        "total_carbohydrate_g": 39.49,
+        "planning_information_only": true
+      },
+      "gluten_free": {
+        "status": "contains deliberate wheat ingredient; reformulation needed",
+        "finished_product_test": null,
+        "cross_contact_plan_verified": false
+      },
+      "heart_friendly_dash": {
+        "status": "unvalidated",
+        "internal_numeric_screen_pass": true,
+        "sodium_mg": 473.4,
+        "saturated_fat_g": 3.01,
+        "whole_day_pattern_review": false
+      },
+      "carb_conscious": {
+        "status": "estimated nutrition filter only",
+        "complete_meal_filter_eligible": true,
+        "total_carbohydrate_g": 39.49,
+        "criterion_g": 40,
+        "regulatory_low_carb_claim": false
+      },
+      "glp1_support": {
+        "status": "unvalidated",
+        "needs_individual_portion_and_tolerance_review": true,
+        "smaller_portion_formula_available": false
+      },
+      "allergen_note": "Ingredient-list allergens do not establish freedom from cross-contact."
+    },
+    "process": [
+      "Prepare weighed cooked chicken, rice, edamame and vegetables.",
+      "Combine the measured soy sauce, honey, ginger, garlic, oil, salt and water; cook as a coating sauce.",
+      "Disperse sesame through the sauce rather than adding an unweighed garnish. Pack all sauce with the chicken."
+    ],
+    "quality": [
+      "Glaze adhesion",
+      "Rice drying",
+      "Sesame/ginger intensity"
+    ],
+    "storageStatus": "Candidate for frozen, fully cooked, single-portion reheat service. No finished-product shelf life or microwave time has been validated.",
+    "mediterranean": false,
+    "carb40": true
+  },
+  {
+    "id": "RD08",
+    "name": "Coconut-ginger chicken with lentil rice and greens",
+    "title": "Coconut-ginger chicken",
+    "description": "A lightly coconut-sauced chicken bowl with lentil rice and greens, designed around balanced flavour.",
+    "flavour": "Coconut & spice",
+    "kind": "Main",
+    "phase": "Phase 2",
+    "proteinType": "Chicken",
+    "nutrition": {
+      "kcal": 529.22,
+      "protein_g": 57.32718,
+      "carbs_g": 40.80912,
+      "fat_g": 15.79661,
+      "fiber_g": 11.0795,
+      "sodium_mg": 458.04499999999996,
+      "saturated_fat_g": 6.574479999999999,
+      "sugars_g": null
+    },
+    "version": "0.2 — weighed R&D prototype, unreleased",
+    "ingredients": [
+      {
+        "name": "Chicken breast, skinless, roasted, edible cooked",
+        "g": 145,
+        "state": "Cooked edible weight",
+        "fdc": 171477
+      },
+      {
+        "name": "Lentils, boiled/drained, no salt",
+        "g": 60,
+        "state": "Cooked edible weight",
+        "fdc": 172421
+      },
+      {
+        "name": "Brown rice, long grain, cooked",
+        "g": 60,
+        "state": "Cooked edible weight",
+        "fdc": 169704
+      },
+      {
+        "name": "Spinach, boiled/drained, no salt",
+        "g": 80,
+        "state": "Cooked edible weight",
+        "fdc": 168463
+      },
+      {
+        "name": "Cauliflower, cooked/drained, no salt",
+        "g": 80,
+        "state": "Cooked edible weight",
+        "fdc": 170397
+      },
+      {
+        "name": "Coconut milk, raw, expressed from grated coconut and water; USDA reference",
+        "g": 20,
+        "state": "Raw expressed liquid before final cooking",
+        "fdc": 170172
+      },
+      {
+        "name": "Olive oil",
+        "g": 4.0,
+        "state": "As-used grams, not mL",
+        "fdc": 171413
+      },
+      {
+        "name": "Onion, cooked/boiled/drained, no salt",
+        "g": 30,
+        "state": "Cooked edible weight",
+        "fdc": 170001
+      },
+      {
+        "name": "Ginger root, trimmed raw",
+        "g": 4,
+        "state": "Raw edible weight",
+        "fdc": 169231
+      },
+      {
+        "name": "Garlic, peeled raw",
+        "g": 3,
+        "state": "Raw edible weight",
+        "fdc": 169230
+      },
+      {
+        "name": "Cumin seed, ground in kitchen",
+        "g": 0.8,
+        "state": "Dry weight",
+        "fdc": 170923
+      },
+      {
+        "name": "Turmeric powder",
+        "g": 0.5,
+        "state": "Dry weight",
+        "fdc": 172231
+      },
+      {
+        "name": "Coriander seed, ground in kitchen",
+        "g": 1,
+        "state": "Dry weight",
+        "fdc": 170922
+      },
+      {
+        "name": "Table salt",
+        "g": 0.7,
+        "state": "Dry weight",
+        "fdc": 173468
+      },
+      {
+        "name": "Potable water; USDA tap-water mineral reference",
+        "g": 25,
+        "state": "As-used grams, not mL",
+        "fdc": 173647
+      }
+    ],
+    "allergens": [],
+    "allergenNote": "Ingredient-based screen only; supplier declarations and cross-contact controls must be reviewed.",
+    "inputMass": 514.0,
+    "finishedMass": null,
+    "price": null,
+    "assessment": {
+      "sku": "RD08",
+      "name": "Coconut-ginger chicken with lentil rice and greens",
+      "kind": "Main",
+      "recipe_version": "0.2 — weighed R&D prototype, unreleased",
+      "clinical_product_approval": false,
+      "approved_medical_badges": [],
+      "low_fodmap": {
+        "status": "unvalidated",
+        "ingredients_requiring_portion_and_combination_review": [
+          "garlic",
+          "onion",
+          "lentils",
+          "cauliflower",
+          "coconut_milk"
+        ],
+        "note": "Flagging an ingredient is a review trigger, not a complete FODMAP assay or automatic failure."
+      },
+      "mediterranean": {
+        "culinary_style_candidate": false,
+        "clinical_suitability": "unvalidated"
+      },
+      "diabetes_friendly": {
+        "status": "unvalidated",
+        "total_carbohydrate_g": 40.81,
+        "planning_information_only": true
+      },
+      "gluten_free": {
+        "status": "ingredient-screen candidate; supply and cross-contact unverified",
+        "finished_product_test": null,
+        "cross_contact_plan_verified": false
+      },
+      "heart_friendly_dash": {
+        "status": "unvalidated",
+        "internal_numeric_screen_pass": false,
+        "sodium_mg": 458.0,
+        "saturated_fat_g": 6.57,
+        "whole_day_pattern_review": false
+      },
+      "carb_conscious": {
+        "status": "estimated nutrition filter only",
+        "complete_meal_filter_eligible": false,
+        "total_carbohydrate_g": 40.81,
+        "criterion_g": 40,
+        "regulatory_low_carb_claim": false
+      },
+      "glp1_support": {
+        "status": "unvalidated",
+        "needs_individual_portion_and_tolerance_review": true,
+        "smaller_portion_formula_available": false
+      },
+      "allergen_note": "Ingredient-list allergens do not establish freedom from cross-contact."
+    },
+    "process": [
+      "Build a measured sauce using the specified raw expressed coconut-milk reference, aromatics, oil and salt; cook under the validated process. Standardize the coconut-milk solids/fat specification.",
+      "Combine with the weighed cooked chicken and vegetables; keep lentil rice as a controlled component.",
+      "Track sauce emulsification through freezing and reheating."
+    ],
+    "quality": [
+      "Coconut-sauce separation",
+      "Flavour at reduced coconut quantity",
+      "Chicken juiciness"
+    ],
+    "storageStatus": "Candidate for frozen, fully cooked, single-portion reheat service. No finished-product shelf life or microwave time has been validated.",
+    "mediterranean": false,
+    "carb40": false
+  },
+  {
+    "id": "RD09",
+    "name": "Peri-peri tilapia with sweet potato, peas and broccoli",
+    "title": "Peri-peri fish & sweet potato",
+    "description": "Tilapia with a lemon-paprika sauce, sweet potato, peas and broccoli. A fish recipe in the next development phase.",
+    "flavour": "Bright & peppery",
+    "kind": "Main",
+    "phase": "Phase 2",
+    "proteinType": "Fish",
+    "nutrition": {
+      "kcal": 519.107,
+      "protein_g": 54.87571500000001,
+      "carbs_g": 47.43564500000001,
+      "fat_g": 14.077305,
+      "fiber_g": 11.6928,
+      "sodium_mg": 499.269,
+      "saturated_fat_g": 3.01614,
+      "sugars_g": 15.37191
+    },
+    "version": "0.2 — weighed R&D prototype, unreleased",
+    "ingredients": [
+      {
+        "name": "Tilapia, cooked dry heat",
+        "g": 175,
+        "state": "Cooked edible weight",
+        "fdc": 175177
+      },
+      {
+        "name": "Sweet potato, baked flesh, no salt",
+        "g": 120,
+        "state": "Cooked edible flesh weight",
+        "fdc": 168483
+      },
+      {
+        "name": "Green peas, cooked/drained, no salt",
+        "g": 70,
+        "state": "Cooked edible weight",
+        "fdc": 170420
+      },
+      {
+        "name": "Broccoli, boiled/drained, no salt",
+        "g": 80,
+        "state": "Cooked edible weight",
+        "fdc": 169967
+      },
+      {
+        "name": "Olive oil",
+        "g": 8.5,
+        "state": "As-used grams, not mL",
+        "fdc": 171413
+      },
+      {
+        "name": "Tomato puree, canned, no added salt",
+        "g": 40,
+        "state": "As-used weight",
+        "fdc": 170460
+      },
+      {
+        "name": "Lemon juice",
+        "g": 10,
+        "state": "As-used grams, not mL",
+        "fdc": 167747
+      },
+      {
+        "name": "Garlic, peeled raw",
+        "g": 3,
+        "state": "Raw edible weight",
+        "fdc": 169230
+      },
+      {
+        "name": "Paprika; smoked form is a culinary prototype specification",
+        "g": 1,
+        "state": "Dry weight",
+        "fdc": 171329
+      },
+      {
+        "name": "Cayenne pepper powder",
+        "g": 0.15,
+        "state": "Dry weight",
+        "fdc": 170932
+      },
+      {
+        "name": "Table salt",
+        "g": 0.8,
+        "state": "Dry weight",
+        "fdc": 173468
+      },
+      {
+        "name": "Potable water; USDA tap-water mineral reference",
+        "g": 10,
+        "state": "As-used grams, not mL",
+        "fdc": 173647
+      }
+    ],
+    "allergens": [
+      "Fish"
+    ],
+    "allergenNote": "Ingredient-based screen only; supplier declarations and cross-contact controls must be reviewed.",
+    "inputMass": 518.45,
+    "finishedMass": null,
+    "price": null,
+    "assessment": {
+      "sku": "RD09",
+      "name": "Peri-peri tilapia with sweet potato, peas and broccoli",
+      "kind": "Main",
+      "recipe_version": "0.2 — weighed R&D prototype, unreleased",
+      "clinical_product_approval": false,
+      "approved_medical_badges": [],
+      "low_fodmap": {
+        "status": "unvalidated",
+        "ingredients_requiring_portion_and_combination_review": [
+          "garlic",
+          "broccoli",
+          "sweet_potato",
+          "peas"
+        ],
+        "note": "Flagging an ingredient is a review trigger, not a complete FODMAP assay or automatic failure."
+      },
+      "mediterranean": {
+        "culinary_style_candidate": false,
+        "clinical_suitability": "unvalidated"
+      },
+      "diabetes_friendly": {
+        "status": "unvalidated",
+        "total_carbohydrate_g": 47.44,
+        "planning_information_only": true
+      },
+      "gluten_free": {
+        "status": "ingredient-screen candidate; supply and cross-contact unverified",
+        "finished_product_test": null,
+        "cross_contact_plan_verified": false
+      },
+      "heart_friendly_dash": {
+        "status": "unvalidated",
+        "internal_numeric_screen_pass": true,
+        "sodium_mg": 499.3,
+        "saturated_fat_g": 3.02,
+        "whole_day_pattern_review": false
+      },
+      "carb_conscious": {
+        "status": "estimated nutrition filter only",
+        "complete_meal_filter_eligible": false,
+        "total_carbohydrate_g": 47.44,
+        "criterion_g": 40,
+        "regulatory_low_carb_claim": false
+      },
+      "glp1_support": {
+        "status": "unvalidated",
+        "needs_individual_portion_and_tolerance_review": true,
+        "smaller_portion_formula_available": false
+      },
+      "allergen_note": "Ingredient-list allergens do not establish freedom from cross-contact."
+    },
+    "process": [
+      "Prepare tilapia to the validated cooking process and weigh the cooked edible fish; remove bones under the specified control.",
+      "Make the measured paprika-tomato-lemon sauce and coat the fish without unweighed pan oil.",
+      "Pack fish separately from the sweet potato/peas where practicable."
+    ],
+    "quality": [
+      "Fish flake integrity",
+      "Oxidized flavour after storage",
+      "Fish reheating window"
+    ],
+    "storageStatus": "Candidate for frozen, fully cooked, single-portion reheat service. No finished-product shelf life or microwave time has been validated.",
+    "mediterranean": false,
+    "carb40": false
+  },
+  {
+    "id": "RD10",
+    "name": "Lean beef and black-bean chilli with brown rice",
+    "title": "Beef & black-bean chilli",
+    "description": "Lean beef and black beans in a tomato chilli, paired with brown rice. Deep, warming flavours.",
+    "flavour": "Comforting classics",
+    "kind": "Main",
+    "phase": "Phase 2",
+    "proteinType": "Beef",
+    "nutrition": {
+      "kcal": 534.301,
+      "protein_g": 54.106595000000006,
+      "carbs_g": 44.114025,
+      "fat_g": 15.844785,
+      "fiber_g": 11.742600000000001,
+      "sodium_mg": 468.717,
+      "saturated_fat_g": 5.64713,
+      "sugars_g": 8.43859
+    },
+    "version": "0.2 — weighed R&D prototype, unreleased",
+    "ingredients": [
+      {
+        "name": "95% lean ground beef, cooked crumbles",
+        "g": 150,
+        "state": "Cooked edible weight",
+        "fdc": 174028
+      },
+      {
+        "name": "Black beans, boiled/drained, no salt",
+        "g": 75,
+        "state": "Cooked edible weight",
+        "fdc": 173735
+      },
+      {
+        "name": "Brown rice, long grain, cooked",
+        "g": 30,
+        "state": "Cooked edible weight",
+        "fdc": 169704
+      },
+      {
+        "name": "Tomato puree, canned, no added salt",
+        "g": 80,
+        "state": "As-used weight",
+        "fdc": 170460
+      },
+      {
+        "name": "Onion, cooked/boiled/drained, no salt",
+        "g": 35,
+        "state": "Cooked edible weight",
+        "fdc": 170001
+      },
+      {
+        "name": "Carrot, boiled/drained, no salt",
+        "g": 70,
+        "state": "Cooked edible weight",
+        "fdc": 170394
+      },
+      {
+        "name": "Olive oil",
+        "g": 3.0,
+        "state": "As-used grams, not mL",
+        "fdc": 171413
+      },
+      {
+        "name": "Garlic, peeled raw",
+        "g": 3,
+        "state": "Raw edible weight",
+        "fdc": 169230
+      },
+      {
+        "name": "Paprika; smoked form is a culinary prototype specification",
+        "g": 1.2,
+        "state": "Dry weight",
+        "fdc": 171329
+      },
+      {
+        "name": "Cumin seed, ground in kitchen",
+        "g": 1,
+        "state": "Dry weight",
+        "fdc": 170923
+      },
+      {
+        "name": "Cayenne pepper powder",
+        "g": 0.15,
+        "state": "Dry weight",
+        "fdc": 170932
+      },
+      {
+        "name": "Table salt",
+        "g": 0.7,
+        "state": "Dry weight",
+        "fdc": 173468
+      },
+      {
+        "name": "Potable water; USDA tap-water mineral reference",
+        "g": 20,
+        "state": "As-used grams, not mL",
+        "fdc": 173647
+      }
+    ],
+    "allergens": [],
+    "allergenNote": "Ingredient-based screen only; supplier declarations and cross-contact controls must be reviewed.",
+    "inputMass": 469.05,
+    "finishedMass": null,
+    "price": null,
+    "assessment": {
+      "sku": "RD10",
+      "name": "Lean beef and black-bean chilli with brown rice",
+      "kind": "Main",
+      "recipe_version": "0.2 — weighed R&D prototype, unreleased",
+      "clinical_product_approval": false,
+      "approved_medical_badges": [],
+      "low_fodmap": {
+        "status": "unvalidated",
+        "ingredients_requiring_portion_and_combination_review": [
+          "garlic",
+          "onion",
+          "black_beans"
+        ],
+        "note": "Flagging an ingredient is a review trigger, not a complete FODMAP assay or automatic failure."
+      },
+      "mediterranean": {
+        "culinary_style_candidate": false,
+        "clinical_suitability": "unvalidated"
+      },
+      "diabetes_friendly": {
+        "status": "unvalidated",
+        "total_carbohydrate_g": 44.11,
+        "planning_information_only": true
+      },
+      "gluten_free": {
+        "status": "ingredient-screen candidate; supply and cross-contact unverified",
+        "finished_product_test": null,
+        "cross_contact_plan_verified": false
+      },
+      "heart_friendly_dash": {
+        "status": "unvalidated",
+        "internal_numeric_screen_pass": false,
+        "sodium_mg": 468.7,
+        "saturated_fat_g": 5.65,
+        "whole_day_pattern_review": false
+      },
+      "carb_conscious": {
+        "status": "estimated nutrition filter only",
+        "complete_meal_filter_eligible": false,
+        "total_carbohydrate_g": 44.11,
+        "criterion_g": 40,
+        "regulatory_low_carb_claim": false
+      },
+      "glp1_support": {
+        "status": "unvalidated",
+        "needs_individual_portion_and_tolerance_review": true,
+        "smaller_portion_formula_available": false
+      },
+      "allergen_note": "Ingredient-list allergens do not establish freedom from cross-contact."
+    },
+    "process": [
+      "Use the specified cooked crumbled95%-lean beef reference and log actual fat and cook loss.",
+      "Combine weighed cooked beans and vegetables with measured tomato sauce, spices and oil.",
+      "Pack with the weighed rice. Maintain separate raw/cooked handling and ground-meat controls."
+    ],
+    "quality": [
+      "Beef fat variability",
+      "Chilli texture",
+      "Bean and carrot integrity"
+    ],
+    "storageStatus": "Candidate for frozen, fully cooked, single-portion reheat service. No finished-product shelf life or microwave time has been validated.",
+    "mediterranean": false,
+    "carb40": false
+  },
+  {
+    "id": "RD11",
+    "name": "Tomato-basil tofu and white-bean ragout",
+    "title": "Tomato-basil tofu ragout",
+    "description": "Firm tofu and white beans folded through a tomato and herb ragout with mushrooms and spinach.",
+    "flavour": "Plant-forward",
+    "kind": "Main",
+    "phase": "Phase 2",
+    "proteinType": "Plant-based recipe",
+    "nutrition": {
+      "kcal": 529.68,
+      "protein_g": 53.935700000000004,
+      "carbs_g": 32.40965,
+      "fat_g": 26.485250000000004,
+      "fiber_g": 13.474,
+      "sodium_mg": 425.28900000000004,
+      "saturated_fat_g": 3.8404999999999996,
+      "sugars_g": null
+    },
+    "version": "0.1 — weighed R&D prototype, unreleased",
+    "ingredients": [
+      {
+        "name": "Firm calcium-set tofu, drained; USDA raw reference",
+        "g": 260,
+        "state": "Drained tofu before final cooking",
+        "fdc": 172475
+      },
+      {
+        "name": "White beans, boiled/drained, no salt",
+        "g": 40,
+        "state": "Cooked edible weight",
+        "fdc": 175203
+      },
+      {
+        "name": "Spinach, boiled/drained, no salt",
+        "g": 80,
+        "state": "Cooked edible weight",
+        "fdc": 168463
+      },
+      {
+        "name": "White mushrooms, cooked/drained, no salt",
+        "g": 50,
+        "state": "Cooked edible weight",
+        "fdc": 169252
+      },
+      {
+        "name": "Tomato puree, canned, no added salt",
+        "g": 60,
+        "state": "As-used weight",
+        "fdc": 170460
+      },
+      {
+        "name": "Onion, cooked/boiled/drained, no salt",
+        "g": 25,
+        "state": "Cooked edible weight",
+        "fdc": 170001
+      },
+      {
+        "name": "Olive oil",
+        "g": 3,
+        "state": "As-used grams, not mL",
+        "fdc": 171413
+      },
+      {
+        "name": "Garlic, peeled raw",
+        "g": 3,
+        "state": "Raw edible weight",
+        "fdc": 169230
+      },
+      {
+        "name": "Oregano, dried",
+        "g": 0.5,
+        "state": "Dry weight",
+        "fdc": 171328
+      },
+      {
+        "name": "Basil, dried",
+        "g": 0.5,
+        "state": "Dry weight",
+        "fdc": 171317
+      },
+      {
+        "name": "Table salt",
+        "g": 0.8,
+        "state": "Dry weight",
+        "fdc": 173468
+      },
+      {
+        "name": "Potable water; USDA tap-water mineral reference",
+        "g": 20,
+        "state": "As-used grams, not mL",
+        "fdc": 173647
+      }
+    ],
+    "allergens": [
+      "Soy"
+    ],
+    "allergenNote": "Ingredient-based screen only; supplier declarations and cross-contact controls must be reviewed.",
+    "inputMass": 542.8,
+    "finishedMass": null,
+    "price": null,
+    "assessment": {
+      "sku": "RD11",
+      "name": "Tomato-basil tofu and white-bean ragout",
+      "kind": "Main",
+      "recipe_version": "0.1 — weighed R&D prototype, unreleased",
+      "clinical_product_approval": false,
+      "approved_medical_badges": [],
+      "low_fodmap": {
+        "status": "unvalidated",
+        "ingredients_requiring_portion_and_combination_review": [
+          "garlic",
+          "onion",
+          "white_beans",
+          "mushroom"
+        ],
+        "note": "Flagging an ingredient is a review trigger, not a complete FODMAP assay or automatic failure."
+      },
+      "mediterranean": {
+        "culinary_style_candidate": true,
+        "clinical_suitability": "unvalidated"
+      },
+      "diabetes_friendly": {
+        "status": "unvalidated",
+        "total_carbohydrate_g": 32.41,
+        "planning_information_only": true
+      },
+      "gluten_free": {
+        "status": "ingredient-screen candidate; supply and cross-contact unverified",
+        "finished_product_test": null,
+        "cross_contact_plan_verified": false
+      },
+      "heart_friendly_dash": {
+        "status": "unvalidated",
+        "internal_numeric_screen_pass": true,
+        "sodium_mg": 425.3,
+        "saturated_fat_g": 3.84,
+        "whole_day_pattern_review": false
+      },
+      "carb_conscious": {
+        "status": "estimated nutrition filter only",
+        "complete_meal_filter_eligible": true,
+        "total_carbohydrate_g": 32.41,
+        "criterion_g": 40,
+        "regulatory_low_carb_claim": false
+      },
+      "glp1_support": {
+        "status": "unvalidated",
+        "needs_individual_portion_and_tolerance_review": true,
+        "smaller_portion_formula_available": false
+      },
+      "allergen_note": "Ingredient-list allergens do not establish freedom from cross-contact."
+    },
+    "process": [
+      "Weigh drained firm tofu before final cooking and cut to a defined cube size.",
+      "Prepare the measured tomato/herb sauce and fold in cooked beans, mushrooms and spinach.",
+      "Heat the assembled ragout under the validated process, retaining sauce; measure finished yield."
+    ],
+    "quality": [
+      "Tofu freeze-thaw texture",
+      "Bean softness",
+      "Perceived meal size and liking"
+    ],
+    "storageStatus": "Candidate for frozen, fully cooked, single-portion reheat service. No finished-product shelf life or microwave time has been validated.",
+    "mediterranean": true,
+    "carb40": true
+  },
+  {
+    "id": "RD12",
+    "name": "Chicken, white-bean and mushroom chilli",
+    "title": "Chicken & white-bean chilli",
+    "description": "Chicken, white beans and mushrooms in a gently spiced, creamy-textured bean sauce.",
+    "flavour": "Comforting classics",
+    "kind": "Main",
+    "phase": "Phase 2",
+    "proteinType": "Chicken",
+    "nutrition": {
+      "kcal": 525.477,
+      "protein_g": 56.68865,
+      "carbs_g": 46.31778,
+      "fat_g": 13.190809999999999,
+      "fiber_g": 10.1661,
+      "sodium_mg": 443.092,
+      "saturated_fat_g": 2.636669,
+      "sugars_g": 6.4749300000000005
+    },
+    "version": "0.2 — weighed R&D prototype, unreleased",
+    "ingredients": [
+      {
+        "name": "Chicken breast, skinless, roasted, edible cooked",
+        "g": 140,
+        "state": "Cooked edible weight",
+        "fdc": 171477
+      },
+      {
+        "name": "White beans, boiled/drained, no salt",
+        "g": 70,
+        "state": "Cooked edible weight",
+        "fdc": 175203
+      },
+      {
+        "name": "Brown rice, long grain, cooked",
+        "g": 50,
+        "state": "Cooked edible weight",
+        "fdc": 169704
+      },
+      {
+        "name": "Spinach, boiled/drained, no salt",
+        "g": 60,
+        "state": "Cooked edible weight",
+        "fdc": 168463
+      },
+      {
+        "name": "White mushrooms, cooked/drained, no salt",
+        "g": 70,
+        "state": "Cooked edible weight",
+        "fdc": 169252
+      },
+      {
+        "name": "Onion, cooked/boiled/drained, no salt",
+        "g": 35,
+        "state": "Cooked edible weight",
+        "fdc": 170001
+      },
+      {
+        "name": "Tomato puree, canned, no added salt",
+        "g": 50,
+        "state": "As-used weight",
+        "fdc": 170460
+      },
+      {
+        "name": "Olive oil",
+        "g": 6.5,
+        "state": "As-used grams, not mL",
+        "fdc": 171413
+      },
+      {
+        "name": "Garlic, peeled raw",
+        "g": 3,
+        "state": "Raw edible weight",
+        "fdc": 169230
+      },
+      {
+        "name": "Paprika; smoked form is a culinary prototype specification",
+        "g": 1,
+        "state": "Dry weight",
+        "fdc": 171329
+      },
+      {
+        "name": "Cumin seed, ground in kitchen",
+        "g": 0.7,
+        "state": "Dry weight",
+        "fdc": 170923
+      },
+      {
+        "name": "Black pepper, ground",
+        "g": 0.2,
+        "state": "Dry weight",
+        "fdc": 170931
+      },
+      {
+        "name": "Table salt",
+        "g": 0.7,
+        "state": "Dry weight",
+        "fdc": 173468
+      },
+      {
+        "name": "Potable water; USDA tap-water mineral reference",
+        "g": 25,
+        "state": "As-used grams, not mL",
+        "fdc": 173647
+      }
+    ],
+    "allergens": [],
+    "allergenNote": "Ingredient-based screen only; supplier declarations and cross-contact controls must be reviewed.",
+    "inputMass": 512.1,
+    "finishedMass": null,
+    "price": null,
+    "assessment": {
+      "sku": "RD12",
+      "name": "Chicken, white-bean and mushroom chilli",
+      "kind": "Main",
+      "recipe_version": "0.2 — weighed R&D prototype, unreleased",
+      "clinical_product_approval": false,
+      "approved_medical_badges": [],
+      "low_fodmap": {
+        "status": "unvalidated",
+        "ingredients_requiring_portion_and_combination_review": [
+          "garlic",
+          "onion",
+          "white_beans",
+          "mushroom"
+        ],
+        "note": "Flagging an ingredient is a review trigger, not a complete FODMAP assay or automatic failure."
+      },
+      "mediterranean": {
+        "culinary_style_candidate": true,
+        "clinical_suitability": "unvalidated"
+      },
+      "diabetes_friendly": {
+        "status": "unvalidated",
+        "total_carbohydrate_g": 46.32,
+        "planning_information_only": true
+      },
+      "gluten_free": {
+        "status": "ingredient-screen candidate; supply and cross-contact unverified",
+        "finished_product_test": null,
+        "cross_contact_plan_verified": false
+      },
+      "heart_friendly_dash": {
+        "status": "unvalidated",
+        "internal_numeric_screen_pass": true,
+        "sodium_mg": 443.1,
+        "saturated_fat_g": 2.64,
+        "whole_day_pattern_review": false
+      },
+      "carb_conscious": {
+        "status": "estimated nutrition filter only",
+        "complete_meal_filter_eligible": false,
+        "total_carbohydrate_g": 46.32,
+        "criterion_g": 40,
+        "regulatory_low_carb_claim": false
+      },
+      "glp1_support": {
+        "status": "unvalidated",
+        "needs_individual_portion_and_tolerance_review": true,
+        "smaller_portion_formula_available": false
+      },
+      "allergen_note": "Ingredient-list allergens do not establish freedom from cross-contact."
+    },
+    "process": [
+      "Prepare weighed cooked chicken, beans, rice and vegetables.",
+      "Blend a measured portion of the beans into the sauce for body; retain the full stated bean allocation.",
+      "Fold in remaining ingredients, retain all sauce, and measure final batch yield."
+    ],
+    "quality": [
+      "Sauce thickness after freezing",
+      "Mushroom water release",
+      "Chicken fibre tenderness"
+    ],
+    "storageStatus": "Candidate for frozen, fully cooked, single-portion reheat service. No finished-product shelf life or microwave time has been validated.",
+    "mediterranean": true,
+    "carb40": false
+  },
+  {
+    "id": "BF01",
+    "name": "Chicken, spinach and oat breakfast bake",
+    "title": "Chicken & spinach breakfast bake",
+    "description": "A savoury oat and egg bake with chicken, beans and spinach, designed for a reheated breakfast.",
+    "flavour": "Savoury mornings",
+    "kind": "Breakfast",
+    "phase": "Pilot extension",
+    "proteinType": "Chicken",
+    "nutrition": {
+      "kcal": 392.3565,
+      "protein_g": 38.446785000000006,
+      "carbs_g": 32.370875000000005,
+      "fat_g": 12.09934,
+      "fiber_g": 8.22745,
+      "sodium_mg": 371.383,
+      "saturated_fat_g": 2.963628,
+      "sugars_g": 2.6041600000000003
+    },
+    "version": "0.1 — weighed R&D prototype, unreleased",
+    "ingredients": [
+      {
+        "name": "Chicken breast, skinless, roasted, edible cooked",
+        "g": 60,
+        "state": "Cooked edible weight",
+        "fdc": 171477
+      },
+      {
+        "name": "Whole egg, raw, without shell",
+        "g": 50,
+        "state": "Raw edible weight",
+        "fdc": 171287
+      },
+      {
+        "name": "Egg white, raw; reference for hygienic separated/pasteurized input",
+        "g": 40,
+        "state": "Raw edible weight",
+        "fdc": 172183
+      },
+      {
+        "name": "Oats, regular/quick, dry, not fortified",
+        "g": 25,
+        "state": "Dry weight",
+        "fdc": 173904
+      },
+      {
+        "name": "Spinach, boiled/drained, no salt",
+        "g": 60,
+        "state": "Cooked edible weight",
+        "fdc": 168463
+      },
+      {
+        "name": "Black beans, boiled/drained, no salt",
+        "g": 40,
+        "state": "Cooked edible weight",
+        "fdc": 173735
+      },
+      {
+        "name": "Tomato puree, canned, no added salt",
+        "g": 30,
+        "state": "As-used weight",
+        "fdc": 170460
+      },
+      {
+        "name": "Olive oil",
+        "g": 3,
+        "state": "As-used grams, not mL",
+        "fdc": 171413
+      },
+      {
+        "name": "Paprika; smoked form is a culinary prototype specification",
+        "g": 0.5,
+        "state": "Dry weight",
+        "fdc": 171329
+      },
+      {
+        "name": "Black pepper, ground",
+        "g": 0.15,
+        "state": "Dry weight",
+        "fdc": 170931
+      },
+      {
+        "name": "Table salt",
+        "g": 0.35,
+        "state": "Dry weight",
+        "fdc": 173468
+      },
+      {
+        "name": "Potable water; USDA tap-water mineral reference",
+        "g": 30,
+        "state": "As-used grams, not mL",
+        "fdc": 173647
+      }
+    ],
+    "allergens": [
+      "Egg",
+      "Oats; check wheat/gluten cross-contact"
+    ],
+    "allergenNote": "Ingredient-based screen only; supplier declarations and cross-contact controls must be reviewed.",
+    "inputMass": 339.0,
+    "finishedMass": null,
+    "price": null,
+    "assessment": {
+      "sku": "BF01",
+      "name": "Chicken, spinach and oat breakfast bake",
+      "kind": "Breakfast",
+      "recipe_version": "0.1 — weighed R&D prototype, unreleased",
+      "clinical_product_approval": false,
+      "approved_medical_badges": [],
+      "low_fodmap": {
+        "status": "unvalidated",
+        "ingredients_requiring_portion_and_combination_review": [
+          "black_beans",
+          "oats"
+        ],
+        "note": "Flagging an ingredient is a review trigger, not a complete FODMAP assay or automatic failure."
+      },
+      "mediterranean": {
+        "culinary_style_candidate": false,
+        "clinical_suitability": "unvalidated"
+      },
+      "diabetes_friendly": {
+        "status": "unvalidated",
+        "total_carbohydrate_g": 32.37,
+        "planning_information_only": true
+      },
+      "gluten_free": {
+        "status": "oat supply needs gluten verification plus cross-contact controls",
+        "finished_product_test": null,
+        "cross_contact_plan_verified": false
+      },
+      "heart_friendly_dash": {
+        "status": "unvalidated",
+        "internal_numeric_screen_pass": true,
+        "sodium_mg": 371.4,
+        "saturated_fat_g": 2.96,
+        "whole_day_pattern_review": false
+      },
+      "carb_conscious": {
+        "status": "estimated nutrition filter only",
+        "complete_meal_filter_eligible": true,
+        "total_carbohydrate_g": 32.37,
+        "criterion_g": 40,
+        "regulatory_low_carb_claim": false
+      },
+      "glp1_support": {
+        "status": "unvalidated",
+        "needs_individual_portion_and_tolerance_review": true,
+        "smaller_portion_formula_available": false
+      },
+      "allergen_note": "Ingredient-list allergens do not establish freedom from cross-contact."
+    },
+    "process": [
+      "Combine raw egg/white with dry oats, measured water and seasonings.",
+      "Fold in weighed cooked chicken, beans and spinach; add all oil to the batter/pan allocation.",
+      "Bake under the validated egg/poultry process; measure cooled cooked yield and cut by mass."
+    ],
+    "quality": [
+      "Egg rubberiness after reheat",
+      "Oat hydration",
+      "Slice integrity"
+    ],
+    "storageStatus": "Candidate for frozen, fully cooked, single-portion reheat service. No finished-product shelf life or microwave time has been validated.",
+    "mediterranean": false,
+    "carb40": true
+  },
+  {
+    "id": "BF02",
+    "name": "Egg, black-bean and sweet-potato breakfast bowl",
+    "title": "Egg & sweet-potato breakfast bowl",
+    "description": "Egg, black beans and sweet potato with spinach. A savoury breakfast bowl for the weekly routine.",
+    "flavour": "Savoury mornings",
+    "kind": "Breakfast",
+    "phase": "Pilot extension",
+    "proteinType": "Egg",
+    "nutrition": {
+      "kcal": 400.4885,
+      "protein_g": 34.517665,
+      "carbs_g": 35.236825,
+      "fat_g": 13.48531,
+      "fiber_g": 9.58935,
+      "sodium_mg": 549.823,
+      "saturated_fat_g": 3.7121079999999993,
+      "sugars_g": 6.928000000000001
+    },
+    "version": "0.1 — weighed R&D prototype, unreleased",
+    "ingredients": [
+      {
+        "name": "Whole egg, raw, without shell",
+        "g": 100,
+        "state": "Raw edible weight",
+        "fdc": 171287
+      },
+      {
+        "name": "Egg white, raw; reference for hygienic separated/pasteurized input",
+        "g": 120,
+        "state": "Raw edible weight",
+        "fdc": 172183
+      },
+      {
+        "name": "Black beans, boiled/drained, no salt",
+        "g": 60,
+        "state": "Cooked edible weight",
+        "fdc": 173735
+      },
+      {
+        "name": "Spinach, boiled/drained, no salt",
+        "g": 60,
+        "state": "Cooked edible weight",
+        "fdc": 168463
+      },
+      {
+        "name": "Sweet potato, baked flesh, no salt",
+        "g": 80,
+        "state": "Cooked edible flesh weight",
+        "fdc": 168483
+      },
+      {
+        "name": "Olive oil",
+        "g": 3,
+        "state": "As-used grams, not mL",
+        "fdc": 171413
+      },
+      {
+        "name": "Paprika; smoked form is a culinary prototype specification",
+        "g": 0.6,
+        "state": "Dry weight",
+        "fdc": 171329
+      },
+      {
+        "name": "Cumin seed, ground in kitchen",
+        "g": 0.4,
+        "state": "Dry weight",
+        "fdc": 170923
+      },
+      {
+        "name": "Black pepper, ground",
+        "g": 0.15,
+        "state": "Dry weight",
+        "fdc": 170931
+      },
+      {
+        "name": "Table salt",
+        "g": 0.35,
+        "state": "Dry weight",
+        "fdc": 173468
+      },
+      {
+        "name": "Potable water; USDA tap-water mineral reference",
+        "g": 10,
+        "state": "As-used grams, not mL",
+        "fdc": 173647
+      }
+    ],
+    "allergens": [
+      "Egg"
+    ],
+    "allergenNote": "Ingredient-based screen only; supplier declarations and cross-contact controls must be reviewed.",
+    "inputMass": 434.5,
+    "finishedMass": null,
+    "price": null,
+    "assessment": {
+      "sku": "BF02",
+      "name": "Egg, black-bean and sweet-potato breakfast bowl",
+      "kind": "Breakfast",
+      "recipe_version": "0.1 — weighed R&D prototype, unreleased",
+      "clinical_product_approval": false,
+      "approved_medical_badges": [],
+      "low_fodmap": {
+        "status": "unvalidated",
+        "ingredients_requiring_portion_and_combination_review": [
+          "black_beans",
+          "sweet_potato"
+        ],
+        "note": "Flagging an ingredient is a review trigger, not a complete FODMAP assay or automatic failure."
+      },
+      "mediterranean": {
+        "culinary_style_candidate": false,
+        "clinical_suitability": "unvalidated"
+      },
+      "diabetes_friendly": {
+        "status": "unvalidated",
+        "total_carbohydrate_g": 35.24,
+        "planning_information_only": true
+      },
+      "gluten_free": {
+        "status": "ingredient-screen candidate; supply and cross-contact unverified",
+        "finished_product_test": null,
+        "cross_contact_plan_verified": false
+      },
+      "heart_friendly_dash": {
+        "status": "unvalidated",
+        "internal_numeric_screen_pass": false,
+        "sodium_mg": 549.8,
+        "saturated_fat_g": 3.71,
+        "whole_day_pattern_review": false
+      },
+      "carb_conscious": {
+        "status": "estimated nutrition filter only",
+        "complete_meal_filter_eligible": true,
+        "total_carbohydrate_g": 35.24,
+        "criterion_g": 40,
+        "regulatory_low_carb_claim": false
+      },
+      "glp1_support": {
+        "status": "unvalidated",
+        "needs_individual_portion_and_tolerance_review": true,
+        "smaller_portion_formula_available": false
+      },
+      "allergen_note": "Ingredient-list allergens do not establish freedom from cross-contact."
+    },
+    "process": [
+      "Cook the measured raw egg/white mixture with the recorded oil and seasoning using the validated process.",
+      "Combine with the weighed cooked beans, spinach and sweet potato.",
+      "Record pan residue and final batch yield; test a soft-set bake versus a scramble in R&D."
+    ],
+    "quality": [
+      "Egg texture after reheat",
+      "Sweet-potato moisture",
+      "Uniform protein distribution"
+    ],
+    "storageStatus": "Candidate for frozen, fully cooked, single-portion reheat service. No finished-product shelf life or microwave time has been validated.",
+    "mediterranean": false,
+    "carb40": true
+  },
+  {
+    "id": "BF03",
+    "name": "Apple-cinnamon Greek-yogurt oat bake",
+    "title": "Apple-cinnamon oat bake",
+    "description": "Apple, cinnamon, Greek yogurt, egg white, oats and chia in a soft breakfast bake.",
+    "flavour": "Cosy mornings",
+    "kind": "Breakfast",
+    "phase": "Phase 2",
+    "proteinType": "Egg & dairy",
+    "nutrition": {
+      "kcal": 378.89,
+      "protein_g": 35.7137,
+      "carbs_g": 46.9043,
+      "fat_g": 5.7902,
+      "fiber_g": 8.419,
+      "sodium_mg": 248.578,
+      "saturated_fat_g": 0.9313500000000001,
+      "sugars_g": null
+    },
+    "version": "0.1 — weighed R&D prototype, unreleased",
+    "ingredients": [
+      {
+        "name": "Greek yogurt, plain, nonfat",
+        "g": 200,
+        "state": "As-used weight",
+        "fdc": 170894
+      },
+      {
+        "name": "Oats, regular/quick, dry, not fortified",
+        "g": 40,
+        "state": "Dry weight",
+        "fdc": 173904
+      },
+      {
+        "name": "Egg white, raw; reference for hygienic separated/pasteurized input",
+        "g": 80,
+        "state": "Raw edible weight",
+        "fdc": 172183
+      },
+      {
+        "name": "Apple with skin, edible portion",
+        "g": 60,
+        "state": "Raw edible weight",
+        "fdc": 171688
+      },
+      {
+        "name": "Chia seeds, dried",
+        "g": 7,
+        "state": "Dry weight",
+        "fdc": 170554
+      },
+      {
+        "name": "Cinnamon powder",
+        "g": 1,
+        "state": "Dry weight",
+        "fdc": 171320
+      },
+      {
+        "name": "Table salt",
+        "g": 0.1,
+        "state": "Dry weight",
+        "fdc": 173468
+      },
+      {
+        "name": "Potable water; USDA tap-water mineral reference",
+        "g": 20,
+        "state": "As-used grams, not mL",
+        "fdc": 173647
+      }
+    ],
+    "allergens": [
+      "Egg",
+      "Milk",
+      "Oats; check wheat/gluten cross-contact"
+    ],
+    "allergenNote": "Ingredient-based screen only; supplier declarations and cross-contact controls must be reviewed.",
+    "inputMass": 408.1,
+    "finishedMass": null,
+    "price": null,
+    "assessment": {
+      "sku": "BF03",
+      "name": "Apple-cinnamon Greek-yogurt oat bake",
+      "kind": "Breakfast",
+      "recipe_version": "0.1 — weighed R&D prototype, unreleased",
+      "clinical_product_approval": false,
+      "approved_medical_badges": [],
+      "low_fodmap": {
+        "status": "unvalidated",
+        "ingredients_requiring_portion_and_combination_review": [
+          "apple",
+          "greek_yogurt",
+          "oats"
+        ],
+        "note": "Flagging an ingredient is a review trigger, not a complete FODMAP assay or automatic failure."
+      },
+      "mediterranean": {
+        "culinary_style_candidate": false,
+        "clinical_suitability": "unvalidated"
+      },
+      "diabetes_friendly": {
+        "status": "unvalidated",
+        "total_carbohydrate_g": 46.9,
+        "planning_information_only": true
+      },
+      "gluten_free": {
+        "status": "oat supply needs gluten verification plus cross-contact controls",
+        "finished_product_test": null,
+        "cross_contact_plan_verified": false
+      },
+      "heart_friendly_dash": {
+        "status": "unvalidated",
+        "internal_numeric_screen_pass": true,
+        "sodium_mg": 248.6,
+        "saturated_fat_g": 0.93,
+        "whole_day_pattern_review": false
+      },
+      "carb_conscious": {
+        "status": "estimated nutrition filter only",
+        "complete_meal_filter_eligible": false,
+        "total_carbohydrate_g": 46.9,
+        "criterion_g": 40,
+        "regulatory_low_carb_claim": false
+      },
+      "glp1_support": {
+        "status": "unvalidated",
+        "needs_individual_portion_and_tolerance_review": true,
+        "smaller_portion_formula_available": false
+      },
+      "allergen_note": "Ingredient-list allergens do not establish freedom from cross-contact."
+    },
+    "process": [
+      "Hydrate oats/chia in measured yogurt, egg white and water; fold in diced edible apple and cinnamon.",
+      "Bake under the validated egg process. The baked format is intentional for the frozen/reheat route.",
+      "Cool, weigh finished yield and portion consistently; assess water release after thaw."
+    ],
+    "quality": [
+      "Yogurt/egg setting",
+      "Apple softness",
+      "Reheated moisture"
+    ],
+    "storageStatus": "Candidate for frozen, fully cooked, single-portion reheat service. No finished-product shelf life or microwave time has been validated.",
+    "mediterranean": false,
+    "carb40": false
+  },
+  {
+    "id": "BF04",
+    "name": "Cocoa-peanut Greek-yogurt oat bake",
+    "title": "Cocoa-peanut oat bake",
+    "description": "Cocoa, peanut butter, Greek yogurt and oats in a baked breakfast. Sweetness is still being refined.",
+    "flavour": "Cosy mornings",
+    "kind": "Breakfast",
+    "phase": "Phase 2",
+    "proteinType": "Egg & dairy",
+    "nutrition": {
+      "kcal": 387.75,
+      "protein_g": 37.7305,
+      "carbs_g": 38.711,
+      "fat_g": 10.556000000000001,
+      "fiber_g": 7.605,
+      "sodium_mg": 250.20800000000003,
+      "saturated_fat_g": 2.225,
+      "sugars_g": null
+    },
+    "version": "0.1 — weighed R&D prototype, unreleased",
+    "ingredients": [
+      {
+        "name": "Greek yogurt, plain, nonfat",
+        "g": 200,
+        "state": "As-used weight",
+        "fdc": 170894
+      },
+      {
+        "name": "Oats, regular/quick, dry, not fortified",
+        "g": 35,
+        "state": "Dry weight",
+        "fdc": 173904
+      },
+      {
+        "name": "Egg white, raw; reference for hygienic separated/pasteurized input",
+        "g": 80,
+        "state": "Raw edible weight",
+        "fdc": 172183
+      },
+      {
+        "name": "Peanut butter, smooth, without salt",
+        "g": 10,
+        "state": "As-used weight",
+        "fdc": 172470
+      },
+      {
+        "name": "Cocoa powder, unsweetened",
+        "g": 5,
+        "state": "Dry weight",
+        "fdc": 169593
+      },
+      {
+        "name": "Chia seeds, dried",
+        "g": 5,
+        "state": "Dry weight",
+        "fdc": 170554
+      },
+      {
+        "name": "Table salt",
+        "g": 0.1,
+        "state": "Dry weight",
+        "fdc": 173468
+      },
+      {
+        "name": "Potable water; USDA tap-water mineral reference",
+        "g": 25,
+        "state": "As-used grams, not mL",
+        "fdc": 173647
+      }
+    ],
+    "allergens": [
+      "Egg",
+      "Milk",
+      "Oats; check wheat/gluten cross-contact",
+      "Peanut"
+    ],
+    "allergenNote": "Ingredient-based screen only; supplier declarations and cross-contact controls must be reviewed.",
+    "inputMass": 360.1,
+    "finishedMass": null,
+    "price": null,
+    "assessment": {
+      "sku": "BF04",
+      "name": "Cocoa-peanut Greek-yogurt oat bake",
+      "kind": "Breakfast",
+      "recipe_version": "0.1 — weighed R&D prototype, unreleased",
+      "clinical_product_approval": false,
+      "approved_medical_badges": [],
+      "low_fodmap": {
+        "status": "unvalidated",
+        "ingredients_requiring_portion_and_combination_review": [
+          "greek_yogurt",
+          "oats"
+        ],
+        "note": "Flagging an ingredient is a review trigger, not a complete FODMAP assay or automatic failure."
+      },
+      "mediterranean": {
+        "culinary_style_candidate": false,
+        "clinical_suitability": "unvalidated"
+      },
+      "diabetes_friendly": {
+        "status": "unvalidated",
+        "total_carbohydrate_g": 38.71,
+        "planning_information_only": true
+      },
+      "gluten_free": {
+        "status": "oat supply needs gluten verification plus cross-contact controls",
+        "finished_product_test": null,
+        "cross_contact_plan_verified": false
+      },
+      "heart_friendly_dash": {
+        "status": "unvalidated",
+        "internal_numeric_screen_pass": true,
+        "sodium_mg": 250.2,
+        "saturated_fat_g": 2.23,
+        "whole_day_pattern_review": false
+      },
+      "carb_conscious": {
+        "status": "estimated nutrition filter only",
+        "complete_meal_filter_eligible": true,
+        "total_carbohydrate_g": 38.71,
+        "criterion_g": 40,
+        "regulatory_low_carb_claim": false
+      },
+      "glp1_support": {
+        "status": "unvalidated",
+        "needs_individual_portion_and_tolerance_review": true,
+        "smaller_portion_formula_available": false
+      },
+      "allergen_note": "Ingredient-list allergens do not establish freedom from cross-contact."
+    },
+    "process": [
+      "Disperse cocoa and peanut butter fully into measured yogurt, egg white and water.",
+      "Fold in oats and chia, then bake using the validated process; no unrecorded chocolate topping or sweetener is included.",
+      "Weigh cooked yield; test sweetness acceptance before adding any ingredient, and version/recalculate any change."
+    ],
+    "quality": [
+      "Cocoa bitterness and sweetness acceptance",
+      "Crumb density",
+      "Reheat dryness"
+    ],
+    "storageStatus": "Candidate for frozen, fully cooked, single-portion reheat service. No finished-product shelf life or microwave time has been validated.",
+    "mediterranean": false,
+    "carb40": true
+  },
+  {
+    "id": "CM01",
+    "name": "Unseasoned cooked chicken protein module",
+    "title": "Chicken protein portion",
+    "description": "A simple portion of unseasoned cooked chicken breast to combine with a base and vegetables.",
+    "flavour": "Build your plate",
+    "kind": "Component",
+    "phase": "Pilot",
+    "proteinType": "Chicken",
+    "nutrition": {
+      "kcal": 165.0,
+      "protein_g": 31.02,
+      "carbs_g": 0.0,
+      "fat_g": 3.57,
+      "fiber_g": 0.0,
+      "sodium_mg": 74.0,
+      "saturated_fat_g": 1.01,
+      "sugars_g": 0.0
+    },
+    "version": "0.1 — weighed R&D prototype, unreleased",
+    "ingredients": [
+      {
+        "name": "Chicken breast, skinless, roasted, edible cooked",
+        "g": 100,
+        "state": "Cooked edible weight",
+        "fdc": 171477
+      }
+    ],
+    "allergens": [],
+    "allergenNote": "Ingredient-based screen only; supplier declarations and cross-contact controls must be reviewed.",
+    "inputMass": 100,
+    "finishedMass": null,
+    "price": null,
+    "assessment": {
+      "sku": "CM01",
+      "name": "Unseasoned cooked chicken protein module",
+      "kind": "Component",
+      "recipe_version": "0.1 — weighed R&D prototype, unreleased",
+      "clinical_product_approval": false,
+      "approved_medical_badges": [],
+      "low_fodmap": {
+        "status": "unvalidated",
+        "ingredients_requiring_portion_and_combination_review": [],
+        "note": "Flagging an ingredient is a review trigger, not a complete FODMAP assay or automatic failure."
+      },
+      "mediterranean": {
+        "culinary_style_candidate": false,
+        "clinical_suitability": "unvalidated"
+      },
+      "diabetes_friendly": {
+        "status": "unvalidated",
+        "total_carbohydrate_g": 0.0,
+        "planning_information_only": true
+      },
+      "gluten_free": {
+        "status": "ingredient-screen candidate; supply and cross-contact unverified",
+        "finished_product_test": null,
+        "cross_contact_plan_verified": false
+      },
+      "heart_friendly_dash": {
+        "status": "unvalidated",
+        "internal_numeric_screen_pass": null,
+        "sodium_mg": 74.0,
+        "saturated_fat_g": 1.01,
+        "whole_day_pattern_review": false
+      },
+      "carb_conscious": {
+        "status": "estimated nutrition filter only",
+        "complete_meal_filter_eligible": false,
+        "total_carbohydrate_g": 0.0,
+        "criterion_g": 40,
+        "regulatory_low_carb_claim": false
+      },
+      "glp1_support": {
+        "status": "unvalidated",
+        "needs_individual_portion_and_tolerance_review": true,
+        "smaller_portion_formula_available": false
+      },
+      "allergen_note": "Ingredient-list allergens do not establish freedom from cross-contact."
+    },
+    "process": [
+      "Cook under the validated poultry process and weigh100g edible cooked breast per module.",
+      "No added oil, brine or salt is included; any seasoning creates a new formula."
+    ],
+    "quality": [
+      "Cooked yield",
+      "Juiciness",
+      "Portion mass"
+    ],
+    "storageStatus": "Candidate for frozen, fully cooked, single-portion reheat service. No finished-product shelf life or microwave time has been validated.",
+    "mediterranean": false,
+    "carb40": false
+  },
+  {
+    "id": "CM02",
+    "name": "Lentil-brown-rice base module",
+    "title": "Lentil & brown-rice base",
+    "description": "Cooked lentils and brown rice with measured seasoning. A flexible foundation for your plate.",
+    "flavour": "Build your plate",
+    "kind": "Component",
+    "phase": "Pilot",
+    "proteinType": "Plant-based recipe",
+    "nutrition": {
+      "kcal": 199.945,
+      "protein_g": 9.28665,
+      "carbs_g": 34.5618,
+      "fat_g": 3.09935,
+      "fiber_g": 7.5135000000000005,
+      "sodium_mg": 83.366,
+      "saturated_fat_g": 0.509125,
+      "sugars_g": 1.6292499999999999
+    },
+    "version": "0.1 — weighed R&D prototype, unreleased",
+    "ingredients": [
+      {
+        "name": "Lentils, boiled/drained, no salt",
+        "g": 80,
+        "state": "Cooked edible weight",
+        "fdc": 172421
+      },
+      {
+        "name": "Brown rice, long grain, cooked",
+        "g": 70,
+        "state": "Cooked edible weight",
+        "fdc": 169704
+      },
+      {
+        "name": "Olive oil",
+        "g": 2,
+        "state": "As-used grams, not mL",
+        "fdc": 171413
+      },
+      {
+        "name": "Garlic, peeled raw",
+        "g": 1,
+        "state": "Raw edible weight",
+        "fdc": 169230
+      },
+      {
+        "name": "Cumin seed, ground in kitchen",
+        "g": 0.5,
+        "state": "Dry weight",
+        "fdc": 170923
+      },
+      {
+        "name": "Table salt",
+        "g": 0.2,
+        "state": "Dry weight",
+        "fdc": 173468
+      },
+      {
+        "name": "Potable water; USDA tap-water mineral reference",
+        "g": 10,
+        "state": "As-used grams, not mL",
+        "fdc": 173647
+      }
+    ],
+    "allergens": [],
+    "allergenNote": "Ingredient-based screen only; supplier declarations and cross-contact controls must be reviewed.",
+    "inputMass": 163.7,
+    "finishedMass": null,
+    "price": null,
+    "assessment": {
+      "sku": "CM02",
+      "name": "Lentil-brown-rice base module",
+      "kind": "Component",
+      "recipe_version": "0.1 — weighed R&D prototype, unreleased",
+      "clinical_product_approval": false,
+      "approved_medical_badges": [],
+      "low_fodmap": {
+        "status": "unvalidated",
+        "ingredients_requiring_portion_and_combination_review": [
+          "garlic",
+          "lentils"
+        ],
+        "note": "Flagging an ingredient is a review trigger, not a complete FODMAP assay or automatic failure."
+      },
+      "mediterranean": {
+        "culinary_style_candidate": false,
+        "clinical_suitability": "unvalidated"
+      },
+      "diabetes_friendly": {
+        "status": "unvalidated",
+        "total_carbohydrate_g": 34.56,
+        "planning_information_only": true
+      },
+      "gluten_free": {
+        "status": "ingredient-screen candidate; supply and cross-contact unverified",
+        "finished_product_test": null,
+        "cross_contact_plan_verified": false
+      },
+      "heart_friendly_dash": {
+        "status": "unvalidated",
+        "internal_numeric_screen_pass": null,
+        "sodium_mg": 83.4,
+        "saturated_fat_g": 0.51,
+        "whole_day_pattern_review": false
+      },
+      "carb_conscious": {
+        "status": "estimated nutrition filter only",
+        "complete_meal_filter_eligible": false,
+        "total_carbohydrate_g": 34.56,
+        "criterion_g": 40,
+        "regulatory_low_carb_claim": false
+      },
+      "glp1_support": {
+        "status": "unvalidated",
+        "needs_individual_portion_and_tolerance_review": true,
+        "smaller_portion_formula_available": false
+      },
+      "allergen_note": "Ingredient-list allergens do not establish freedom from cross-contact."
+    },
+    "process": [
+      "Fold the weighed cooked lentils and rice together with all measured seasoning, oil and water.",
+      "Record finishing loss and final yield before setting a retail portion weight."
+    ],
+    "quality": [
+      "Rice firmness",
+      "Lentil integrity",
+      "Fibre allocation"
+    ],
+    "storageStatus": "Candidate for frozen, fully cooked, single-portion reheat service. No finished-product shelf life or microwave time has been validated.",
+    "mediterranean": false,
+    "carb40": false
+  },
+  {
+    "id": "CM03",
+    "name": "Broccoli-carrot vegetable module",
+    "title": "Broccoli & carrot side",
+    "description": "A measured portion of cooked broccoli and carrots with a simple dressing.",
+    "flavour": "Build your plate",
+    "kind": "Component",
+    "phase": "Pilot",
+    "proteinType": "Plant-based recipe",
+    "nutrition": {
+      "kcal": 80.12,
+      "protein_g": 2.4534999999999996,
+      "carbs_g": 11.843000000000002,
+      "fat_g": 3.4659999999999997,
+      "fiber_g": 4.755,
+      "sodium_mg": 151.026,
+      "saturated_fat_g": 0.50044,
+      "sugars_g": 3.653
+    },
+    "version": "0.1 — weighed R&D prototype, unreleased",
+    "ingredients": [
+      {
+        "name": "Broccoli, boiled/drained, no salt",
+        "g": 80,
+        "state": "Cooked edible weight",
+        "fdc": 169967
+      },
+      {
+        "name": "Carrot, boiled/drained, no salt",
+        "g": 70,
+        "state": "Cooked edible weight",
+        "fdc": 170394
+      },
+      {
+        "name": "Olive oil",
+        "g": 3,
+        "state": "As-used grams, not mL",
+        "fdc": 171413
+      },
+      {
+        "name": "Lemon juice",
+        "g": 5,
+        "state": "As-used grams, not mL",
+        "fdc": 167747
+      },
+      {
+        "name": "Table salt",
+        "g": 0.2,
+        "state": "Dry weight",
+        "fdc": 173468
+      }
+    ],
+    "allergens": [],
+    "allergenNote": "Ingredient-based screen only; supplier declarations and cross-contact controls must be reviewed.",
+    "inputMass": 158.2,
+    "finishedMass": null,
+    "price": null,
+    "assessment": {
+      "sku": "CM03",
+      "name": "Broccoli-carrot vegetable module",
+      "kind": "Component",
+      "recipe_version": "0.1 — weighed R&D prototype, unreleased",
+      "clinical_product_approval": false,
+      "approved_medical_badges": [],
+      "low_fodmap": {
+        "status": "unvalidated",
+        "ingredients_requiring_portion_and_combination_review": [
+          "broccoli"
+        ],
+        "note": "Flagging an ingredient is a review trigger, not a complete FODMAP assay or automatic failure."
+      },
+      "mediterranean": {
+        "culinary_style_candidate": false,
+        "clinical_suitability": "unvalidated"
+      },
+      "diabetes_friendly": {
+        "status": "unvalidated",
+        "total_carbohydrate_g": 11.84,
+        "planning_information_only": true
+      },
+      "gluten_free": {
+        "status": "ingredient-screen candidate; supply and cross-contact unverified",
+        "finished_product_test": null,
+        "cross_contact_plan_verified": false
+      },
+      "heart_friendly_dash": {
+        "status": "unvalidated",
+        "internal_numeric_screen_pass": null,
+        "sodium_mg": 151.0,
+        "saturated_fat_g": 0.5,
+        "whole_day_pattern_review": false
+      },
+      "carb_conscious": {
+        "status": "estimated nutrition filter only",
+        "complete_meal_filter_eligible": false,
+        "total_carbohydrate_g": 11.84,
+        "criterion_g": 40,
+        "regulatory_low_carb_claim": false
+      },
+      "glp1_support": {
+        "status": "unvalidated",
+        "needs_individual_portion_and_tolerance_review": true,
+        "smaller_portion_formula_available": false
+      },
+      "allergen_note": "Ingredient-list allergens do not establish freedom from cross-contact."
+    },
+    "process": [
+      "Use the reference cooked/drained vegetables and include the entire measured dressing.",
+      "Recalculate if changed to a more dehydrated roasting process or if additional oil is used."
+    ],
+    "quality": [
+      "Colour",
+      "Vegetable texture",
+      "Drain/purge loss"
+    ],
+    "storageStatus": "Candidate for frozen, fully cooked, single-portion reheat service. No finished-product shelf life or microwave time has been validated.",
+    "mediterranean": false,
+    "carb40": false
+  },
+  {
+    "id": "CM04",
+    "name": "Tomato-herb sauce module",
+    "title": "Tomato & herb sauce",
+    "description": "A simple cooked tomato and herb sauce to finish a meal. Every ingredient is part of the recipe calculation.",
+    "flavour": "Build your plate",
+    "kind": "Component",
+    "phase": "Pilot",
+    "proteinType": "Plant-based recipe",
+    "nutrition": {
+      "kcal": 32.296,
+      "protein_g": 0.98806,
+      "carbs_g": 5.4821,
+      "fat_g": 1.12664,
+      "fiber_g": 1.0914,
+      "sodium_mg": 71.485,
+      "saturated_fat_g": 0.15943400000000002,
+      "sugars_g": 2.6599199999999996
+    },
+    "version": "0.1 — weighed R&D prototype, unreleased",
+    "ingredients": [
+      {
+        "name": "Tomato puree, canned, no added salt",
+        "g": 45,
+        "state": "As-used weight",
+        "fdc": 170460
+      },
+      {
+        "name": "Onion, cooked/boiled/drained, no salt",
+        "g": 10,
+        "state": "Cooked edible weight",
+        "fdc": 170001
+      },
+      {
+        "name": "Garlic, peeled raw",
+        "g": 1,
+        "state": "Raw edible weight",
+        "fdc": 169230
+      },
+      {
+        "name": "Olive oil",
+        "g": 1,
+        "state": "As-used grams, not mL",
+        "fdc": 171413
+      },
+      {
+        "name": "Table salt",
+        "g": 0.15,
+        "state": "Dry weight",
+        "fdc": 173468
+      },
+      {
+        "name": "Basil, dried",
+        "g": 0.2,
+        "state": "Dry weight",
+        "fdc": 171317
+      },
+      {
+        "name": "Potable water; USDA tap-water mineral reference",
+        "g": 2.65,
+        "state": "As-used grams, not mL",
+        "fdc": 173647
+      }
+    ],
+    "allergens": [],
+    "allergenNote": "Ingredient-based screen only; supplier declarations and cross-contact controls must be reviewed.",
+    "inputMass": 60.0,
+    "finishedMass": null,
+    "price": null,
+    "assessment": {
+      "sku": "CM04",
+      "name": "Tomato-herb sauce module",
+      "kind": "Component",
+      "recipe_version": "0.1 — weighed R&D prototype, unreleased",
+      "clinical_product_approval": false,
+      "approved_medical_badges": [],
+      "low_fodmap": {
+        "status": "unvalidated",
+        "ingredients_requiring_portion_and_combination_review": [
+          "garlic",
+          "onion"
+        ],
+        "note": "Flagging an ingredient is a review trigger, not a complete FODMAP assay or automatic failure."
+      },
+      "mediterranean": {
+        "culinary_style_candidate": false,
+        "clinical_suitability": "unvalidated"
+      },
+      "diabetes_friendly": {
+        "status": "unvalidated",
+        "total_carbohydrate_g": 5.48,
+        "planning_information_only": true
+      },
+      "gluten_free": {
+        "status": "ingredient-screen candidate; supply and cross-contact unverified",
+        "finished_product_test": null,
+        "cross_contact_plan_verified": false
+      },
+      "heart_friendly_dash": {
+        "status": "unvalidated",
+        "internal_numeric_screen_pass": null,
+        "sodium_mg": 71.5,
+        "saturated_fat_g": 0.16,
+        "whole_day_pattern_review": false
+      },
+      "carb_conscious": {
+        "status": "estimated nutrition filter only",
+        "complete_meal_filter_eligible": false,
+        "total_carbohydrate_g": 5.48,
+        "criterion_g": 40,
+        "regulatory_low_carb_claim": false
+      },
+      "glp1_support": {
+        "status": "unvalidated",
+        "needs_individual_portion_and_tolerance_review": true,
+        "smaller_portion_formula_available": false
+      },
+      "allergen_note": "Ingredient-list allergens do not establish freedom from cross-contact."
+    },
+    "process": [
+      "Blend and cook the weighed ingredients; retain all solids and oil.",
+      "Measure final batch yield; restore only measured evaporative water if the validated formula specifies it."
+    ],
+    "quality": [
+      "Brix/viscosity consistency",
+      "Oil separation",
+      "Sauce retention"
+    ],
+    "storageStatus": "Candidate for frozen, fully cooked, single-portion reheat service. No finished-product shelf life or microwave time has been validated.",
+    "mediterranean": false,
+    "carb40": false
+  },
+  {
+    "id": "DA01",
+    "name": "Lemon-herb chicken with brown rice, carrot and spinach",
+    "title": "Lemon-herb chicken, rice & greens",
+    "description": "Lemon, oregano and olive oil with rice and vegetables. The draft recipe uses no onion or garlic.",
+    "flavour": "Lemon & herbs",
+    "kind": "Main",
+    "phase": "Development",
+    "proteinType": "Chicken",
+    "nutrition": {
+      "kcal": 518.4615,
+      "protein_g": 52.211585,
+      "carbs_g": 42.151525,
+      "fat_g": 14.92709,
+      "fiber_g": 5.66645,
+      "sodium_mg": 386.825,
+      "saturated_fat_g": 3.014783,
+      "sugars_g": 3.26581
+    },
+    "version": "0.1 — diet adaptation prototype, unreleased",
+    "ingredients": [
+      {
+        "name": "Chicken breast, skinless, roasted, edible cooked",
+        "g": 150,
+        "state": "Cooked edible weight",
+        "fdc": 171477
+      },
+      {
+        "name": "Brown rice, long grain, cooked",
+        "g": 130,
+        "state": "Cooked edible weight",
+        "fdc": 169704
+      },
+      {
+        "name": "Carrot, boiled/drained, no salt",
+        "g": 70,
+        "state": "Cooked edible weight",
+        "fdc": 170394
+      },
+      {
+        "name": "Spinach, boiled/drained, no salt",
+        "g": 50,
+        "state": "Cooked edible weight",
+        "fdc": 168463
+      },
+      {
+        "name": "Olive oil",
+        "g": 8,
+        "state": "As-used grams, not mL",
+        "fdc": 171413
+      },
+      {
+        "name": "Lemon juice",
+        "g": 12,
+        "state": "As-used grams, not mL",
+        "fdc": 167747
+      },
+      {
+        "name": "Oregano, dried",
+        "g": 0.5,
+        "state": "Dry weight",
+        "fdc": 171328
+      },
+      {
+        "name": "Black pepper, ground",
+        "g": 0.15,
+        "state": "Dry weight",
+        "fdc": 170931
+      },
+      {
+        "name": "Table salt",
+        "g": 0.5,
+        "state": "Dry weight",
+        "fdc": 173468
+      },
+      {
+        "name": "Potable water; USDA tap-water mineral reference",
+        "g": 20,
+        "state": "As-used grams, not mL",
+        "fdc": 173647
+      }
+    ],
+    "allergens": [],
+    "allergenNote": "Ingredient-based screen only. An empty list does not mean allergy-free; supplier declarations and cross-contact controls remain unverified.",
+    "inputMass": 441.15,
+    "finishedMass": null,
+    "price": null,
+    "assessment": {
+      "clinical_product_approval": false,
+      "approved_medical_badges": []
+    },
+    "process": [
+      "Cook plain chicken and rice to their defined component specifications; weigh cooked edible portions. No brine or stock may be substituted without recipe and nutrient review.",
+      "Prepare carrots and spinach separately; record raw edible and cooked drained masses for the FODMAP assessment.",
+      "Heat the measured lemon, oil, oregano, pepper, salt and water sauce and allocate all of it to the portion; pack components under the approved cooling and frozen-product process."
+    ],
+    "quality": [
+      "Chicken moisture after freezing and reheating",
+      "Rice water uptake and hardness",
+      "Spinach drip and colour",
+      "Full-serving FODMAP assessment after ingredient-state reconciliation"
+    ],
+    "storageStatus": "Frozen fully cooked single-portion candidate. Shelf life, after-thaw duration and microwave runtime have not been validated.",
+    "mediterranean": true,
+    "carb40": false,
+    "photoReference": "RD01",
+    "intendedProgrammes": [
+      "low-fodmap",
+      "mediterranean",
+      "gluten-free",
+      "diabetes-friendly"
+    ],
+    "validation_gates": [
+      "Chef locks ingredient specifications, weighed formula version, preparation state and culinary method.",
+      "Qualified nutrition professional checks reference data, actual supplier composition, finished yield, meal allocation and intended programme.",
+      "Food-safety lead validates cooking, rapid cooling, freezing, pack integrity, cold-chain delivery and reheating at the actual production load.",
+      "QC records independent production batches, analytical results where required, sensory results and deviations before release.",
+      "Final shelf-life dates, after-thaw handling and appliance-specific reheating instructions remain blank until the product/pack/process trials support them.",
+      "Customer labels and any diet or nutrient claims undergo review before the recipe can be sold as a qualified programme meal.",
+      "Check the current authoritative FODMAP database in the same ingredient state, exact serving size and whole-meal combination; source guidance was reviewed but no full proprietary app database or laboratory FODMAP assay was accessed.",
+      "For cooked vegetables, measure raw edible input and cooking yield before comparison with raw-vegetable FODMAP entries. Do not treat cooked grams as equivalent raw grams.",
+      "Obtain qualified full-formula review and appropriate product substantiation; any certification/logo requires the actual licensing process.",
+      "Verify every supplier ingredient and compound ingredient for gluten and validate cross-contact controls and applicable finished-product testing before a gluten-free/celiac-suitability claim."
+    ],
+    "smallPlate": false,
+    "clinicalApproval": false,
+    "shelfLifeDays": null,
+    "afterThawHours": null,
+    "reheatTimeSeconds": null
+  },
+  {
+    "id": "DA02",
+    "name": "Ginger-lemon fish with quinoa, carrot and spinach",
+    "title": "Ginger-lemon fish & quinoa",
+    "description": "Ginger and lemon over fish, quinoa and softly cooked vegetables.",
+    "flavour": "Ginger & lemon",
+    "kind": "Main",
+    "phase": "Development",
+    "proteinType": "Fish",
+    "nutrition": {
+      "kcal": 483.4665,
+      "protein_g": 49.602385,
+      "carbs_g": 35.609725,
+      "fat_g": 16.89869,
+      "fiber_g": 7.20395,
+      "sodium_mg": 378.96,
+      "saturated_fat_g": 3.225308,
+      "sugars_g": 4.26086
+    },
+    "version": "0.1 — diet adaptation prototype, unreleased",
+    "ingredients": [
+      {
+        "name": "Tilapia, cooked dry heat",
+        "g": 160,
+        "state": "Cooked edible weight",
+        "fdc": 175177
+      },
+      {
+        "name": "Quinoa, cooked",
+        "g": 120,
+        "state": "Cooked edible weight",
+        "fdc": 168917
+      },
+      {
+        "name": "Carrot, boiled/drained, no salt",
+        "g": 75,
+        "state": "Cooked edible weight",
+        "fdc": 170394
+      },
+      {
+        "name": "Spinach, boiled/drained, no salt",
+        "g": 60,
+        "state": "Cooked edible weight",
+        "fdc": 168463
+      },
+      {
+        "name": "Olive oil",
+        "g": 10,
+        "state": "As-used grams, not mL",
+        "fdc": 171413
+      },
+      {
+        "name": "Lemon juice",
+        "g": 12,
+        "state": "As-used grams, not mL",
+        "fdc": 167747
+      },
+      {
+        "name": "Ginger root, trimmed raw",
+        "g": 4,
+        "state": "Raw edible weight",
+        "fdc": 169231
+      },
+      {
+        "name": "Black pepper, ground",
+        "g": 0.15,
+        "state": "Dry weight",
+        "fdc": 170931
+      },
+      {
+        "name": "Table salt",
+        "g": 0.5,
+        "state": "Dry weight",
+        "fdc": 173468
+      },
+      {
+        "name": "Potable water; USDA tap-water mineral reference",
+        "g": 20,
+        "state": "As-used grams, not mL",
+        "fdc": 173647
+      }
+    ],
+    "allergens": [
+      "Fish"
+    ],
+    "allergenNote": "Ingredient-based screen only. An empty list does not mean allergy-free; supplier declarations and cross-contact controls remain unverified.",
+    "inputMass": 461.65,
+    "finishedMass": null,
+    "price": null,
+    "assessment": {
+      "clinical_product_approval": false,
+      "approved_medical_badges": []
+    },
+    "process": [
+      "Use the locked tilapia species and supplier specification; cook to the verified fish process and weigh the cooked edible portion.",
+      "Cook quinoa and vegetables separately; weigh drained edible portions and retain vegetable raw-to-cooked records.",
+      "Heat the measured ginger-lemon sauce; allocate it around the fish to limit drying, and pack under the validated frozen-product process."
+    ],
+    "quality": [
+      "Fish flaking and moisture after reheat",
+      "Fish odour and oxidation through storage",
+      "Quinoa texture",
+      "Full-serving FODMAP review"
+    ],
+    "storageStatus": "Frozen fully cooked single-portion candidate. Shelf life, after-thaw duration and microwave runtime have not been validated.",
+    "mediterranean": true,
+    "carb40": true,
+    "photoReference": "RD09",
+    "intendedProgrammes": [
+      "low-fodmap",
+      "mediterranean",
+      "gluten-free",
+      "diabetes-friendly"
+    ],
+    "validation_gates": [
+      "Chef locks ingredient specifications, weighed formula version, preparation state and culinary method.",
+      "Qualified nutrition professional checks reference data, actual supplier composition, finished yield, meal allocation and intended programme.",
+      "Food-safety lead validates cooking, rapid cooling, freezing, pack integrity, cold-chain delivery and reheating at the actual production load.",
+      "QC records independent production batches, analytical results where required, sensory results and deviations before release.",
+      "Final shelf-life dates, after-thaw handling and appliance-specific reheating instructions remain blank until the product/pack/process trials support them.",
+      "Customer labels and any diet or nutrient claims undergo review before the recipe can be sold as a qualified programme meal.",
+      "Check the current authoritative FODMAP database in the same ingredient state, exact serving size and whole-meal combination; source guidance was reviewed but no full proprietary app database or laboratory FODMAP assay was accessed.",
+      "For cooked vegetables, measure raw edible input and cooking yield before comparison with raw-vegetable FODMAP entries. Do not treat cooked grams as equivalent raw grams.",
+      "Obtain qualified full-formula review and appropriate product substantiation; any certification/logo requires the actual licensing process.",
+      "Verify every supplier ingredient and compound ingredient for gluten and validate cross-contact controls and applicable finished-product testing before a gluten-free/celiac-suitability claim."
+    ],
+    "smallPlate": false,
+    "clinicalApproval": false,
+    "shelfLifeDays": null,
+    "afterThawHours": null,
+    "reheatTimeSeconds": null
+  },
+  {
+    "id": "DA03",
+    "name": "Sesame-ginger firm tofu, rice and vegetables",
+    "title": "Sesame-ginger tofu & rice",
+    "description": "Firm tofu with ginger, sesame, brown rice and vegetables, without onion or garlic in the draft formula.",
+    "flavour": "Ginger & sesame",
+    "kind": "Main",
+    "phase": "Development",
+    "proteinType": "Plant-based recipe",
+    "nutrition": {
+      "kcal": 467.16,
+      "protein_g": 31.8464,
+      "carbs_g": 44.9103,
+      "fat_g": 20.9955,
+      "fiber_g": 9.417,
+      "sodium_mg": 300.65,
+      "saturated_fat_g": 3.14965,
+      "sugars_g": null
+    },
+    "version": "0.1 — diet adaptation prototype, unreleased",
+    "ingredients": [
+      {
+        "name": "Firm calcium-set tofu, drained; USDA raw reference",
+        "g": 150,
+        "state": "Drained tofu before final cooking",
+        "fdc": 172475
+      },
+      {
+        "name": "Brown rice, long grain, cooked",
+        "g": 120,
+        "state": "Cooked edible weight",
+        "fdc": 169704
+      },
+      {
+        "name": "Carrot, boiled/drained, no salt",
+        "g": 75,
+        "state": "Cooked edible weight",
+        "fdc": 170394
+      },
+      {
+        "name": "Spinach, boiled/drained, no salt",
+        "g": 50,
+        "state": "Cooked edible weight",
+        "fdc": 168463
+      },
+      {
+        "name": "Sesame kernels, toasted, no salt",
+        "g": 3,
+        "state": "Dry weight",
+        "fdc": 170152
+      },
+      {
+        "name": "Olive oil",
+        "g": 5,
+        "state": "As-used grams, not mL",
+        "fdc": 171413
+      },
+      {
+        "name": "Ginger root, trimmed raw",
+        "g": 3,
+        "state": "Raw edible weight",
+        "fdc": 169231
+      },
+      {
+        "name": "Lemon juice",
+        "g": 10,
+        "state": "As-used grams, not mL",
+        "fdc": 167747
+      },
+      {
+        "name": "Table salt",
+        "g": 0.5,
+        "state": "Dry weight",
+        "fdc": 173468
+      },
+      {
+        "name": "Potable water; USDA tap-water mineral reference",
+        "g": 20,
+        "state": "As-used grams, not mL",
+        "fdc": 173647
+      }
+    ],
+    "allergens": [
+      "Sesame",
+      "Soy"
+    ],
+    "allergenNote": "Ingredient-based screen only. An empty list does not mean allergy-free; supplier declarations and cross-contact controls remain unverified.",
+    "inputMass": 436.5,
+    "finishedMass": null,
+    "price": null,
+    "assessment": {
+      "clinical_product_approval": false,
+      "approved_medical_badges": []
+    },
+    "process": [
+      "Confirm firm drained tofu specification. Weigh tofu after standard draining and before final cooking; record drained liquid and any subsequent solids or oil loss.",
+      "Cook the rice and vegetables separately, preserving the raw-to-cooked vegetable yield record.",
+      "Coat tofu with measured ginger, sesame, oil, lemon, salt and water; cook under the verified process, allocate the sauce and pack with rice and vegetables."
+    ],
+    "quality": [
+      "Tofu texture and drip after freezing",
+      "Sesame flavour retention",
+      "Tofu supplier and full-serving FODMAP review",
+      "Portion and nutrient reconciliation after tofu moisture loss"
+    ],
+    "storageStatus": "Frozen fully cooked single-portion candidate. Shelf life, after-thaw duration and microwave runtime have not been validated.",
+    "mediterranean": false,
+    "carb40": false,
+    "photoReference": "RD06",
+    "intendedProgrammes": [
+      "low-fodmap",
+      "gluten-free",
+      "diabetes-friendly"
+    ],
+    "validation_gates": [
+      "Chef locks ingredient specifications, weighed formula version, preparation state and culinary method.",
+      "Qualified nutrition professional checks reference data, actual supplier composition, finished yield, meal allocation and intended programme.",
+      "Food-safety lead validates cooking, rapid cooling, freezing, pack integrity, cold-chain delivery and reheating at the actual production load.",
+      "QC records independent production batches, analytical results where required, sensory results and deviations before release.",
+      "Final shelf-life dates, after-thaw handling and appliance-specific reheating instructions remain blank until the product/pack/process trials support them.",
+      "Customer labels and any diet or nutrient claims undergo review before the recipe can be sold as a qualified programme meal.",
+      "Check the current authoritative FODMAP database in the same ingredient state, exact serving size and whole-meal combination; source guidance was reviewed but no full proprietary app database or laboratory FODMAP assay was accessed.",
+      "For cooked vegetables, measure raw edible input and cooking yield before comparison with raw-vegetable FODMAP entries. Do not treat cooked grams as equivalent raw grams.",
+      "Obtain qualified full-formula review and appropriate product substantiation; any certification/logo requires the actual licensing process.",
+      "Lock firm drained tofu supplier, coagulant, moisture and draining procedure. No silken-tofu substitution without reformulation and review.",
+      "Verify every supplier ingredient and compound ingredient for gluten and validate cross-contact controls and applicable finished-product testing before a gluten-free/celiac-suitability claim."
+    ],
+    "smallPlate": false,
+    "clinicalApproval": false,
+    "shelfLifeDays": null,
+    "afterThawHours": null,
+    "reheatTimeSeconds": null
+  },
+  {
+    "id": "DA04",
+    "name": "Tomato-basil chicken and quinoa bowl",
+    "title": "Tomato-basil chicken & quinoa",
+    "description": "Tomato-basil chicken, quinoa, lentils and spinach in a sauce-led bowl.",
+    "flavour": "Tomato & basil",
+    "kind": "Main",
+    "phase": "Development",
+    "proteinType": "Chicken",
+    "nutrition": {
+      "kcal": 524.129,
+      "protein_g": 55.99464,
+      "carbs_g": 46.26606,
+      "fat_g": 12.8649,
+      "fiber_g": 10.1321,
+      "sodium_mg": 409.391,
+      "saturated_fat_g": 2.481229,
+      "sugars_g": 6.64145
+    },
+    "version": "0.1 — diet adaptation prototype, unreleased",
+    "ingredients": [
+      {
+        "name": "Chicken breast, skinless, roasted, edible cooked",
+        "g": 140,
+        "state": "Cooked edible weight",
+        "fdc": 171477
+      },
+      {
+        "name": "Quinoa, cooked",
+        "g": 120,
+        "state": "Cooked edible weight",
+        "fdc": 168917
+      },
+      {
+        "name": "Lentils, boiled/drained, no salt",
+        "g": 40,
+        "state": "Cooked edible weight",
+        "fdc": 172421
+      },
+      {
+        "name": "Spinach, boiled/drained, no salt",
+        "g": 60,
+        "state": "Cooked edible weight",
+        "fdc": 168463
+      },
+      {
+        "name": "Tomato puree, canned, no added salt",
+        "g": 70,
+        "state": "As-used weight",
+        "fdc": 170460
+      },
+      {
+        "name": "Onion, cooked/boiled/drained, no salt",
+        "g": 25,
+        "state": "Cooked edible weight",
+        "fdc": 170001
+      },
+      {
+        "name": "Olive oil",
+        "g": 5,
+        "state": "As-used grams, not mL",
+        "fdc": 171413
+      },
+      {
+        "name": "Garlic, peeled raw",
+        "g": 3,
+        "state": "Raw edible weight",
+        "fdc": 169230
+      },
+      {
+        "name": "Basil, dried",
+        "g": 0.8,
+        "state": "Dry weight",
+        "fdc": 171317
+      },
+      {
+        "name": "Oregano, dried",
+        "g": 0.3,
+        "state": "Dry weight",
+        "fdc": 171328
+      },
+      {
+        "name": "Table salt",
+        "g": 0.6,
+        "state": "Dry weight",
+        "fdc": 173468
+      },
+      {
+        "name": "Potable water; USDA tap-water mineral reference",
+        "g": 10,
+        "state": "As-used grams, not mL",
+        "fdc": 173647
+      }
+    ],
+    "allergens": [],
+    "allergenNote": "Ingredient-based screen only. An empty list does not mean allergy-free; supplier declarations and cross-contact controls remain unverified.",
+    "inputMass": 474.7,
+    "finishedMass": null,
+    "price": null,
+    "assessment": {
+      "clinical_product_approval": false,
+      "approved_medical_badges": []
+    },
+    "process": [
+      "Cook plain chicken, quinoa, lentils and spinach to the stated component basis; weigh edible cooked portions.",
+      "Cook onion and garlic with the measured oil; add tomato, herbs, salt and water and reconcile all sauce and pan losses.",
+      "Pack the measured sauce with chicken and quinoa under the approved portion, cooling and freezing process."
+    ],
+    "quality": [
+      "Quinoa sauce uptake after reheat",
+      "Chicken moisture",
+      "Tomato acidity and herb balance",
+      "Supplier gluten declarations, cleaning validation and finished-product gluten testing"
+    ],
+    "storageStatus": "Frozen fully cooked single-portion candidate. Shelf life, after-thaw duration and microwave runtime have not been validated.",
+    "mediterranean": true,
+    "carb40": false,
+    "photoReference": "RD04",
+    "intendedProgrammes": [
+      "gluten-free",
+      "mediterranean",
+      "diabetes-friendly",
+      "heart-friendly-dash"
+    ],
+    "validation_gates": [
+      "Chef locks ingredient specifications, weighed formula version, preparation state and culinary method.",
+      "Qualified nutrition professional checks reference data, actual supplier composition, finished yield, meal allocation and intended programme.",
+      "Food-safety lead validates cooking, rapid cooling, freezing, pack integrity, cold-chain delivery and reheating at the actual production load.",
+      "QC records independent production batches, analytical results where required, sensory results and deviations before release.",
+      "Final shelf-life dates, after-thaw handling and appliance-specific reheating instructions remain blank until the product/pack/process trials support them.",
+      "Customer labels and any diet or nutrient claims undergo review before the recipe can be sold as a qualified programme meal.",
+      "Verify every supplier ingredient and compound ingredient for gluten and validate cross-contact controls and applicable finished-product testing before a gluten-free/celiac-suitability claim."
+    ],
+    "smallPlate": false,
+    "clinicalApproval": false,
+    "shelfLifeDays": null,
+    "afterThawHours": null,
+    "reheatTimeSeconds": null
+  },
+  {
+    "id": "DA05",
+    "name": "Sesame-lemon chicken with edamame rice",
+    "title": "Sesame-lemon chicken & edamame",
+    "description": "Chicken, edamame and brown rice with sesame, lemon and ginger.",
+    "flavour": "Sesame & citrus",
+    "kind": "Main",
+    "phase": "Development",
+    "proteinType": "Chicken",
+    "nutrition": {
+      "kcal": 518.24,
+      "protein_g": 55.887,
+      "carbs_g": 36.6832,
+      "fat_g": 16.8803,
+      "fiber_g": 8.555,
+      "sodium_mg": 373.8,
+      "saturated_fat_g": 3.08007,
+      "sugars_g": null
+    },
+    "version": "0.1 — diet adaptation prototype, unreleased",
+    "ingredients": [
+      {
+        "name": "Chicken breast, skinless, roasted, edible cooked",
+        "g": 140,
+        "state": "Cooked edible weight",
+        "fdc": 171477
+      },
+      {
+        "name": "Brown rice, long grain, cooked",
+        "g": 65,
+        "state": "Cooked edible weight",
+        "fdc": 169704
+      },
+      {
+        "name": "Green soybeans, boiled/drained, no salt",
+        "g": 60,
+        "state": "Cooked edible shelled weight",
+        "fdc": 169283
+      },
+      {
+        "name": "Broccoli, boiled/drained, no salt",
+        "g": 80,
+        "state": "Cooked edible weight",
+        "fdc": 169967
+      },
+      {
+        "name": "Carrot, boiled/drained, no salt",
+        "g": 50,
+        "state": "Cooked edible weight",
+        "fdc": 170394
+      },
+      {
+        "name": "Sesame kernels, toasted, no salt",
+        "g": 4,
+        "state": "Dry weight",
+        "fdc": 170152
+      },
+      {
+        "name": "Olive oil",
+        "g": 5,
+        "state": "As-used grams, not mL",
+        "fdc": 171413
+      },
+      {
+        "name": "Lemon juice",
+        "g": 12,
+        "state": "As-used grams, not mL",
+        "fdc": 167747
+      },
+      {
+        "name": "Garlic, peeled raw",
+        "g": 3,
+        "state": "Raw edible weight",
+        "fdc": 169230
+      },
+      {
+        "name": "Ginger root, trimmed raw",
+        "g": 4,
+        "state": "Raw edible weight",
+        "fdc": 169231
+      },
+      {
+        "name": "Table salt",
+        "g": 0.5,
+        "state": "Dry weight",
+        "fdc": 173468
+      },
+      {
+        "name": "Potable water; USDA tap-water mineral reference",
+        "g": 20,
+        "state": "As-used grams, not mL",
+        "fdc": 173647
+      }
+    ],
+    "allergens": [
+      "Sesame",
+      "Soy"
+    ],
+    "allergenNote": "Ingredient-based screen only. An empty list does not mean allergy-free; supplier declarations and cross-contact controls remain unverified.",
+    "inputMass": 443.5,
+    "finishedMass": null,
+    "price": null,
+    "assessment": {
+      "clinical_product_approval": false,
+      "approved_medical_badges": []
+    },
+    "process": [
+      "Weigh plain cooked chicken, rice, edamame and vegetables to the defined component specifications.",
+      "Cook a sauce from the measured lemon, ginger, garlic, sesame, oil, salt and water without soy sauce; allocate all sauce to the meal.",
+      "Pack rice and vegetables separately from sauced chicken where feasible; apply the verified cooling, freezing and reheating process."
+    ],
+    "quality": [
+      "Sesame flavour balance without soy sauce",
+      "Edamame firmness after reheat",
+      "Broccoli water release",
+      "Supplier gluten status and cross-contact controls"
+    ],
+    "storageStatus": "Frozen fully cooked single-portion candidate. Shelf life, after-thaw duration and microwave runtime have not been validated.",
+    "mediterranean": false,
+    "carb40": true,
+    "photoReference": "RD07",
+    "intendedProgrammes": [
+      "gluten-free",
+      "diabetes-friendly",
+      "carb-conscious",
+      "heart-friendly-dash"
+    ],
+    "validation_gates": [
+      "Chef locks ingredient specifications, weighed formula version, preparation state and culinary method.",
+      "Qualified nutrition professional checks reference data, actual supplier composition, finished yield, meal allocation and intended programme.",
+      "Food-safety lead validates cooking, rapid cooling, freezing, pack integrity, cold-chain delivery and reheating at the actual production load.",
+      "QC records independent production batches, analytical results where required, sensory results and deviations before release.",
+      "Final shelf-life dates, after-thaw handling and appliance-specific reheating instructions remain blank until the product/pack/process trials support them.",
+      "Customer labels and any diet or nutrient claims undergo review before the recipe can be sold as a qualified programme meal.",
+      "Verify every supplier ingredient and compound ingredient for gluten and validate cross-contact controls and applicable finished-product testing before a gluten-free/celiac-suitability claim."
+    ],
+    "smallPlate": false,
+    "clinicalApproval": false,
+    "shelfLifeDays": null,
+    "afterThawHours": null,
+    "reheatTimeSeconds": null
+  },
+  {
+    "id": "DA06",
+    "name": "Lemon-oregano chicken, lentil rice and vegetables",
+    "title": "Lemon-oregano chicken & lentil rice",
+    "description": "Lemon-oregano chicken with lentils, brown rice and vegetables. The full portion’s estimated sodium is shown before you choose.",
+    "flavour": "Lemon & oregano",
+    "kind": "Main",
+    "phase": "Development",
+    "proteinType": "Chicken",
+    "nutrition": {
+      "kcal": 535.882,
+      "protein_g": 54.62853,
+      "carbs_g": 47.6209,
+      "fat_g": 14.16127,
+      "fiber_g": 11.6526,
+      "sodium_mg": 274.94,
+      "saturated_fat_g": 2.801894,
+      "sugars_g": 5.06498
+    },
+    "version": "0.1 — diet adaptation prototype, unreleased",
+    "ingredients": [
+      {
+        "name": "Chicken breast, skinless, roasted, edible cooked",
+        "g": 140,
+        "state": "Cooked edible weight",
+        "fdc": 171477
+      },
+      {
+        "name": "Lentils, boiled/drained, no salt",
+        "g": 70,
+        "state": "Cooked edible weight",
+        "fdc": 172421
+      },
+      {
+        "name": "Brown rice, long grain, cooked",
+        "g": 80,
+        "state": "Cooked edible weight",
+        "fdc": 169704
+      },
+      {
+        "name": "Broccoli, boiled/drained, no salt",
+        "g": 80,
+        "state": "Cooked edible weight",
+        "fdc": 169967
+      },
+      {
+        "name": "Carrot, boiled/drained, no salt",
+        "g": 60,
+        "state": "Cooked edible weight",
+        "fdc": 170394
+      },
+      {
+        "name": "Olive oil",
+        "g": 7.5,
+        "state": "As-used grams, not mL",
+        "fdc": 171413
+      },
+      {
+        "name": "Lemon juice",
+        "g": 15,
+        "state": "As-used grams, not mL",
+        "fdc": 167747
+      },
+      {
+        "name": "Garlic, peeled raw",
+        "g": 2,
+        "state": "Raw edible weight",
+        "fdc": 169230
+      },
+      {
+        "name": "Cumin seed, ground in kitchen",
+        "g": 0.5,
+        "state": "Dry weight",
+        "fdc": 170923
+      },
+      {
+        "name": "Oregano, dried",
+        "g": 0.5,
+        "state": "Dry weight",
+        "fdc": 171328
+      },
+      {
+        "name": "Black pepper, ground",
+        "g": 0.2,
+        "state": "Dry weight",
+        "fdc": 170931
+      },
+      {
+        "name": "Table salt",
+        "g": 0.25,
+        "state": "Dry weight",
+        "fdc": 173468
+      },
+      {
+        "name": "Potable water; USDA tap-water mineral reference",
+        "g": 15,
+        "state": "As-used grams, not mL",
+        "fdc": 173647
+      }
+    ],
+    "allergens": [],
+    "allergenNote": "Ingredient-based screen only. An empty list does not mean allergy-free; supplier declarations and cross-contact controls remain unverified.",
+    "inputMass": 470.95,
+    "finishedMass": null,
+    "price": null,
+    "assessment": {
+      "clinical_product_approval": false,
+      "approved_medical_badges": []
+    },
+    "process": [
+      "Use unbrined chicken and unsalted cooked lentils, rice and vegetables. Supplier salt additions must enter the nutrition calculation.",
+      "Prepare the measured lemon-herb sauce, weigh salt on a scale appropriate to the batch size and allocate all sauce.",
+      "Record cooked component and packed portion weights; apply the verified frozen-product process."
+    ],
+    "quality": [
+      "Blind sensory salt-acid balance against RD01",
+      "Sodium verification using actual supplier values and product testing",
+      "Sauce allocation consistency",
+      "Whole-week DASH food-group review"
+    ],
+    "storageStatus": "Frozen fully cooked single-portion candidate. Shelf life, after-thaw duration and microwave runtime have not been validated.",
+    "mediterranean": true,
+    "carb40": false,
+    "photoReference": "RD01",
+    "intendedProgrammes": [
+      "heart-friendly-dash",
+      "mediterranean",
+      "gluten-free",
+      "diabetes-friendly"
+    ],
+    "validation_gates": [
+      "Chef locks ingredient specifications, weighed formula version, preparation state and culinary method.",
+      "Qualified nutrition professional checks reference data, actual supplier composition, finished yield, meal allocation and intended programme.",
+      "Food-safety lead validates cooking, rapid cooling, freezing, pack integrity, cold-chain delivery and reheating at the actual production load.",
+      "QC records independent production batches, analytical results where required, sensory results and deviations before release.",
+      "Final shelf-life dates, after-thaw handling and appliance-specific reheating instructions remain blank until the product/pack/process trials support them.",
+      "Customer labels and any diet or nutrient claims undergo review before the recipe can be sold as a qualified programme meal.",
+      "Verify every supplier ingredient and compound ingredient for gluten and validate cross-contact controls and applicable finished-product testing before a gluten-free/celiac-suitability claim."
+    ],
+    "smallPlate": false,
+    "clinicalApproval": false,
+    "shelfLifeDays": null,
+    "afterThawHours": null,
+    "reheatTimeSeconds": null
+  },
+  {
+    "id": "DA07",
+    "name": "Lemon chicken with cauliflower, lentils and greens",
+    "title": "Lemon chicken & cauliflower bowl",
+    "description": "Chicken over cauliflower, a smaller rice allocation, lentils and greens. Total carbohydrate is shown for the full portion.",
+    "flavour": "Bright & savoury",
+    "kind": "Main",
+    "phase": "Development",
+    "proteinType": "Chicken",
+    "nutrition": {
+      "kcal": 482.64,
+      "protein_g": 56.42525,
+      "carbs_g": 31.559,
+      "fat_g": 14.88655,
+      "fiber_g": 10.023,
+      "sodium_mg": 406.775,
+      "saturated_fat_g": 2.89725,
+      "sugars_g": 5.3901
+    },
+    "version": "0.1 — diet adaptation prototype, unreleased",
+    "ingredients": [
+      {
+        "name": "Chicken breast, skinless, roasted, edible cooked",
+        "g": 150,
+        "state": "Cooked edible weight",
+        "fdc": 171477
+      },
+      {
+        "name": "Brown rice, long grain, cooked",
+        "g": 40,
+        "state": "Cooked edible weight",
+        "fdc": 169704
+      },
+      {
+        "name": "Lentils, boiled/drained, no salt",
+        "g": 40,
+        "state": "Cooked edible weight",
+        "fdc": 172421
+      },
+      {
+        "name": "Cauliflower, cooked/drained, no salt",
+        "g": 120,
+        "state": "Cooked edible weight",
+        "fdc": 170397
+      },
+      {
+        "name": "Spinach, boiled/drained, no salt",
+        "g": 80,
+        "state": "Cooked edible weight",
+        "fdc": 168463
+      },
+      {
+        "name": "Carrot, boiled/drained, no salt",
+        "g": 40,
+        "state": "Cooked edible weight",
+        "fdc": 170394
+      },
+      {
+        "name": "Olive oil",
+        "g": 8,
+        "state": "As-used grams, not mL",
+        "fdc": 171413
+      },
+      {
+        "name": "Lemon juice",
+        "g": 12,
+        "state": "As-used grams, not mL",
+        "fdc": 167747
+      },
+      {
+        "name": "Garlic, peeled raw",
+        "g": 2,
+        "state": "Raw edible weight",
+        "fdc": 169230
+      },
+      {
+        "name": "Cumin seed, ground in kitchen",
+        "g": 0.5,
+        "state": "Dry weight",
+        "fdc": 170923
+      },
+      {
+        "name": "Oregano, dried",
+        "g": 0.5,
+        "state": "Dry weight",
+        "fdc": 171328
+      },
+      {
+        "name": "Table salt",
+        "g": 0.5,
+        "state": "Dry weight",
+        "fdc": 173468
+      },
+      {
+        "name": "Potable water; USDA tap-water mineral reference",
+        "g": 20,
+        "state": "As-used grams, not mL",
+        "fdc": 173647
+      }
+    ],
+    "allergens": [],
+    "allergenNote": "Ingredient-based screen only. An empty list does not mean allergy-free; supplier declarations and cross-contact controls remain unverified.",
+    "inputMass": 513.5,
+    "finishedMass": null,
+    "price": null,
+    "assessment": {
+      "clinical_product_approval": false,
+      "approved_medical_badges": []
+    },
+    "process": [
+      "Cook and weigh each component to the source state; keep cauliflower and spinach draining consistent.",
+      "Prepare the measured lemon, garlic, cumin, oregano, oil, salt and water sauce and retain all served material.",
+      "Pack the protein and vegetables with their defined rice/lentil allocation; verify reheating across the deepest region."
+    ],
+    "quality": [
+      "Cauliflower water release and odour after storage",
+      "Customer acceptance of rice-to-vegetable ratio",
+      "Nutrient and portion variation",
+      "Pack cold-spot reheating performance"
+    ],
+    "storageStatus": "Frozen fully cooked single-portion candidate. Shelf life, after-thaw duration and microwave runtime have not been validated.",
+    "mediterranean": false,
+    "carb40": true,
+    "photoReference": "RD01",
+    "intendedProgrammes": [
+      "carb-conscious",
+      "diabetes-friendly",
+      "gluten-free",
+      "heart-friendly-dash"
+    ],
+    "validation_gates": [
+      "Chef locks ingredient specifications, weighed formula version, preparation state and culinary method.",
+      "Qualified nutrition professional checks reference data, actual supplier composition, finished yield, meal allocation and intended programme.",
+      "Food-safety lead validates cooking, rapid cooling, freezing, pack integrity, cold-chain delivery and reheating at the actual production load.",
+      "QC records independent production batches, analytical results where required, sensory results and deviations before release.",
+      "Final shelf-life dates, after-thaw handling and appliance-specific reheating instructions remain blank until the product/pack/process trials support them.",
+      "Customer labels and any diet or nutrient claims undergo review before the recipe can be sold as a qualified programme meal.",
+      "Verify every supplier ingredient and compound ingredient for gluten and validate cross-contact controls and applicable finished-product testing before a gluten-free/celiac-suitability claim."
+    ],
+    "smallPlate": false,
+    "clinicalApproval": false,
+    "shelfLifeDays": null,
+    "afterThawHours": null,
+    "reheatTimeSeconds": null
+  },
+  {
+    "id": "DA08",
+    "name": "Small plate: lemon chicken, rice and greens",
+    "title": "Small plate · lemon chicken & rice",
+    "description": "A smaller chicken, rice and vegetable portion with lemon and herbs, for personalised meal planning.",
+    "flavour": "A smaller portion",
+    "kind": "Main",
+    "phase": "Development",
+    "proteinType": "Chicken",
+    "nutrition": {
+      "kcal": 333.005,
+      "protein_g": 34.991,
+      "carbs_g": 26.74926,
+      "fat_g": 9.29454,
+      "fiber_g": 5.5465,
+      "sodium_mg": 247.329,
+      "saturated_fat_g": 1.859203,
+      "sugars_g": 2.70487
+    },
+    "version": "0.1 — diet adaptation prototype, unreleased",
+    "ingredients": [
+      {
+        "name": "Chicken breast, skinless, roasted, edible cooked",
+        "g": 95,
+        "state": "Cooked edible weight",
+        "fdc": 171477
+      },
+      {
+        "name": "Brown rice, long grain, cooked",
+        "g": 60,
+        "state": "Cooked edible weight",
+        "fdc": 169704
+      },
+      {
+        "name": "Lentils, boiled/drained, no salt",
+        "g": 25,
+        "state": "Cooked edible weight",
+        "fdc": 172421
+      },
+      {
+        "name": "Carrot, boiled/drained, no salt",
+        "g": 50,
+        "state": "Cooked edible weight",
+        "fdc": 170394
+      },
+      {
+        "name": "Spinach, boiled/drained, no salt",
+        "g": 40,
+        "state": "Cooked edible weight",
+        "fdc": 168463
+      },
+      {
+        "name": "Olive oil",
+        "g": 5,
+        "state": "As-used grams, not mL",
+        "fdc": 171413
+      },
+      {
+        "name": "Lemon juice",
+        "g": 8,
+        "state": "As-used grams, not mL",
+        "fdc": 167747
+      },
+      {
+        "name": "Oregano, dried",
+        "g": 0.3,
+        "state": "Dry weight",
+        "fdc": 171328
+      },
+      {
+        "name": "Table salt",
+        "g": 0.3,
+        "state": "Dry weight",
+        "fdc": 173468
+      },
+      {
+        "name": "Potable water; USDA tap-water mineral reference",
+        "g": 15,
+        "state": "As-used grams, not mL",
+        "fdc": 173647
+      }
+    ],
+    "allergens": [],
+    "allergenNote": "Ingredient-based screen only. An empty list does not mean allergy-free; supplier declarations and cross-contact controls remain unverified.",
+    "inputMass": 298.6,
+    "finishedMass": null,
+    "price": null,
+    "assessment": {
+      "clinical_product_approval": false,
+      "approved_medical_badges": []
+    },
+    "process": [
+      "Cook and weigh plain chicken, rice, lentils and vegetables using the specified ingredient states.",
+      "Combine the measured lemon, herbs, oil, salt and water sauce; allocate the complete sauce.",
+      "Use a validated smaller-portion pack and record final mass; establish its own freezing and reheating profile rather than copying a larger pack’s time."
+    ],
+    "quality": [
+      "Small-pack cold-spot reheating",
+      "Protein moisture at lower fill weight",
+      "Portion satisfaction and sensory tolerance feedback",
+      "Dietitian review of total-day adequacy; no medication or weight-loss promise"
+    ],
+    "storageStatus": "Frozen fully cooked single-portion candidate. Shelf life, after-thaw duration and microwave runtime have not been validated.",
+    "mediterranean": false,
+    "carb40": true,
+    "photoReference": "RD01",
+    "intendedProgrammes": [
+      "glp1-support",
+      "diabetes-friendly",
+      "carb-conscious",
+      "gluten-free"
+    ],
+    "validation_gates": [
+      "Chef locks ingredient specifications, weighed formula version, preparation state and culinary method.",
+      "Qualified nutrition professional checks reference data, actual supplier composition, finished yield, meal allocation and intended programme.",
+      "Food-safety lead validates cooking, rapid cooling, freezing, pack integrity, cold-chain delivery and reheating at the actual production load.",
+      "QC records independent production batches, analytical results where required, sensory results and deviations before release.",
+      "Final shelf-life dates, after-thaw handling and appliance-specific reheating instructions remain blank until the product/pack/process trials support them.",
+      "Customer labels and any diet or nutrient claims undergo review before the recipe can be sold as a qualified programme meal.",
+      "Verify every supplier ingredient and compound ingredient for gluten and validate cross-contact controls and applicable finished-product testing before a gluten-free/celiac-suitability claim.",
+      "Qualified nutrition review must consider treatment stage, gastrointestinal symptoms, total-day adequacy and individual protein/fibre/fat tolerance; do not equate small portion with universal suitability."
+    ],
+    "smallPlate": true,
+    "clinicalApproval": false,
+    "shelfLifeDays": null,
+    "afterThawHours": null,
+    "reheatTimeSeconds": null
+  },
+  {
+    "id": "DA09",
+    "name": "Small plate: lemon fish and quinoa",
+    "title": "Small plate · lemon fish & quinoa",
+    "description": "A smaller portion of fish, quinoa and cooked vegetables with lemon and ginger.",
+    "flavour": "A smaller portion",
+    "kind": "Main",
+    "phase": "Development",
+    "proteinType": "Fish",
+    "nutrition": {
+      "kcal": 309.0,
+      "protein_g": 33.7804,
+      "carbs_g": 23.4524,
+      "fat_g": 9.606,
+      "fiber_g": 4.93,
+      "sodium_mg": 246.984,
+      "saturated_fat_g": 1.94091,
+      "sugars_g": 3.1805
+    },
+    "version": "0.1 — diet adaptation prototype, unreleased",
+    "ingredients": [
+      {
+        "name": "Tilapia, cooked dry heat",
+        "g": 110,
+        "state": "Cooked edible weight",
+        "fdc": 175177
+      },
+      {
+        "name": "Quinoa, cooked",
+        "g": 75,
+        "state": "Cooked edible weight",
+        "fdc": 168917
+      },
+      {
+        "name": "Carrot, boiled/drained, no salt",
+        "g": 60,
+        "state": "Cooked edible weight",
+        "fdc": 170394
+      },
+      {
+        "name": "Spinach, boiled/drained, no salt",
+        "g": 40,
+        "state": "Cooked edible weight",
+        "fdc": 168463
+      },
+      {
+        "name": "Olive oil",
+        "g": 5,
+        "state": "As-used grams, not mL",
+        "fdc": 171413
+      },
+      {
+        "name": "Lemon juice",
+        "g": 10,
+        "state": "As-used grams, not mL",
+        "fdc": 167747
+      },
+      {
+        "name": "Ginger root, trimmed raw",
+        "g": 2,
+        "state": "Raw edible weight",
+        "fdc": 169231
+      },
+      {
+        "name": "Table salt",
+        "g": 0.3,
+        "state": "Dry weight",
+        "fdc": 173468
+      },
+      {
+        "name": "Potable water; USDA tap-water mineral reference",
+        "g": 15,
+        "state": "As-used grams, not mL",
+        "fdc": 173647
+      }
+    ],
+    "allergens": [
+      "Fish"
+    ],
+    "allergenNote": "Ingredient-based screen only. An empty list does not mean allergy-free; supplier declarations and cross-contact controls remain unverified.",
+    "inputMass": 317.3,
+    "finishedMass": null,
+    "price": null,
+    "assessment": {
+      "clinical_product_approval": false,
+      "approved_medical_badges": []
+    },
+    "process": [
+      "Use the specified tilapia and record cooked edible yield; weigh quinoa and cooked vegetables separately.",
+      "Heat the measured lemon-ginger sauce and allocate the complete amount to the portion.",
+      "Pack in the locked smaller-portion tray; validate cold-spot reheating and fish sensory quality at end of proposed shelf life."
+    ],
+    "quality": [
+      "Fish texture and moisture at small fill weight",
+      "Storage oxidation and odour",
+      "Small-pack reheating uniformity",
+      "Personalised total-day protein and energy adequacy review"
+    ],
+    "storageStatus": "Frozen fully cooked single-portion candidate. Shelf life, after-thaw duration and microwave runtime have not been validated.",
+    "mediterranean": true,
+    "carb40": true,
+    "photoReference": "RD09",
+    "intendedProgrammes": [
+      "glp1-support",
+      "diabetes-friendly",
+      "carb-conscious",
+      "gluten-free",
+      "mediterranean"
+    ],
+    "validation_gates": [
+      "Chef locks ingredient specifications, weighed formula version, preparation state and culinary method.",
+      "Qualified nutrition professional checks reference data, actual supplier composition, finished yield, meal allocation and intended programme.",
+      "Food-safety lead validates cooking, rapid cooling, freezing, pack integrity, cold-chain delivery and reheating at the actual production load.",
+      "QC records independent production batches, analytical results where required, sensory results and deviations before release.",
+      "Final shelf-life dates, after-thaw handling and appliance-specific reheating instructions remain blank until the product/pack/process trials support them.",
+      "Customer labels and any diet or nutrient claims undergo review before the recipe can be sold as a qualified programme meal.",
+      "Verify every supplier ingredient and compound ingredient for gluten and validate cross-contact controls and applicable finished-product testing before a gluten-free/celiac-suitability claim.",
+      "Qualified nutrition review must consider treatment stage, gastrointestinal symptoms, total-day adequacy and individual protein/fibre/fat tolerance; do not equate small portion with universal suitability."
+    ],
+    "smallPlate": true,
+    "clinicalApproval": false,
+    "shelfLifeDays": null,
+    "afterThawHours": null,
+    "reheatTimeSeconds": null
+  },
+  {
+    "id": "DA10",
+    "name": "Tomato-herb tofu, lentil and quinoa bowl",
+    "title": "Tomato-herb tofu & lentil bowl",
+    "description": "Tofu, lentils, quinoa and vegetables in a tomato-herb sauce with olive oil.",
+    "flavour": "Tomato & herbs",
+    "kind": "Main",
+    "phase": "Development",
+    "proteinType": "Plant-based recipe",
+    "nutrition": {
+      "kcal": 531.51,
+      "protein_g": 41.7181,
+      "carbs_g": 50.50855,
+      "fat_g": 22.21275,
+      "fiber_g": 16.873,
+      "sodium_mg": 315.955,
+      "saturated_fat_g": 3.1519,
+      "sugars_g": null
+    },
+    "version": "0.1 — diet adaptation prototype, unreleased",
+    "ingredients": [
+      {
+        "name": "Firm calcium-set tofu, drained; USDA raw reference",
+        "g": 160,
+        "state": "Drained tofu before final cooking",
+        "fdc": 172475
+      },
+      {
+        "name": "Lentils, boiled/drained, no salt",
+        "g": 80,
+        "state": "Cooked edible weight",
+        "fdc": 172421
+      },
+      {
+        "name": "Quinoa, cooked",
+        "g": 80,
+        "state": "Cooked edible weight",
+        "fdc": 168917
+      },
+      {
+        "name": "Carrot, boiled/drained, no salt",
+        "g": 60,
+        "state": "Cooked edible weight",
+        "fdc": 170394
+      },
+      {
+        "name": "Spinach, boiled/drained, no salt",
+        "g": 60,
+        "state": "Cooked edible weight",
+        "fdc": 168463
+      },
+      {
+        "name": "Tomato puree, canned, no added salt",
+        "g": 50,
+        "state": "As-used weight",
+        "fdc": 170460
+      },
+      {
+        "name": "Olive oil",
+        "g": 6,
+        "state": "As-used grams, not mL",
+        "fdc": 171413
+      },
+      {
+        "name": "Garlic, peeled raw",
+        "g": 2,
+        "state": "Raw edible weight",
+        "fdc": 169230
+      },
+      {
+        "name": "Oregano, dried",
+        "g": 0.5,
+        "state": "Dry weight",
+        "fdc": 171328
+      },
+      {
+        "name": "Basil, dried",
+        "g": 0.5,
+        "state": "Dry weight",
+        "fdc": 171317
+      },
+      {
+        "name": "Table salt",
+        "g": 0.5,
+        "state": "Dry weight",
+        "fdc": 173468
+      },
+      {
+        "name": "Potable water; USDA tap-water mineral reference",
+        "g": 20,
+        "state": "As-used grams, not mL",
+        "fdc": 173647
+      }
+    ],
+    "allergens": [
+      "Soy"
+    ],
+    "allergenNote": "Ingredient-based screen only. An empty list does not mean allergy-free; supplier declarations and cross-contact controls remain unverified.",
+    "inputMass": 519.5,
+    "finishedMass": null,
+    "price": null,
+    "assessment": {
+      "clinical_product_approval": false,
+      "approved_medical_badges": []
+    },
+    "process": [
+      "Weigh firm drained tofu before final cooking; weigh lentils, quinoa and vegetables in their specified cooked state.",
+      "Prepare tomato, garlic, oregano, basil, oil, salt and water sauce; reconcile any discarded liquid or pan loss.",
+      "Heat tofu and sauce under the verified process; pack with grains and vegetables, then use the approved cooling and freezing method."
+    ],
+    "quality": [
+      "Tofu texture and sauce separation after freezing",
+      "Lentil and quinoa integrity",
+      "Fibre level and portion acceptability",
+      "Weekly plant-food diversity review"
+    ],
+    "storageStatus": "Frozen fully cooked single-portion candidate. Shelf life, after-thaw duration and microwave runtime have not been validated.",
+    "mediterranean": true,
+    "carb40": false,
+    "photoReference": "RD11",
+    "intendedProgrammes": [
+      "mediterranean",
+      "diabetes-friendly",
+      "gluten-free",
+      "heart-friendly-dash"
+    ],
+    "validation_gates": [
+      "Chef locks ingredient specifications, weighed formula version, preparation state and culinary method.",
+      "Qualified nutrition professional checks reference data, actual supplier composition, finished yield, meal allocation and intended programme.",
+      "Food-safety lead validates cooking, rapid cooling, freezing, pack integrity, cold-chain delivery and reheating at the actual production load.",
+      "QC records independent production batches, analytical results where required, sensory results and deviations before release.",
+      "Final shelf-life dates, after-thaw handling and appliance-specific reheating instructions remain blank until the product/pack/process trials support them.",
+      "Customer labels and any diet or nutrient claims undergo review before the recipe can be sold as a qualified programme meal.",
+      "Verify every supplier ingredient and compound ingredient for gluten and validate cross-contact controls and applicable finished-product testing before a gluten-free/celiac-suitability claim."
+    ],
+    "smallPlate": false,
+    "clinicalApproval": false,
+    "shelfLifeDays": null,
+    "afterThawHours": null,
+    "reheatTimeSeconds": null
+  }
+]
